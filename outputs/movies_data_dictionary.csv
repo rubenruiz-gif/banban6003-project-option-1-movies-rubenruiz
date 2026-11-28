@@ -1,0 +1,12 @@
+column_name,data_type,description,source,transformation_or_derivation,notes_or_concerns
+movieId,int64,Unique identifier per movie.,Movies dataset,No transformation; retained from the original dataset.,Used this as a key to join audience rating CTE to movies table.
+user_rating_mean,float64,Mean audience rating per movie.,Ratings dataset,"Calculated using AVG(rating), grouped by movieId",Currently unfiltered and unordered. Ratings range from 0.5 to 5.0. Each movie has at least one recorded rating.
+user_rating_count,int64,Number of audience ratings per movie.,Ratings dataset,"Calculated using COUNT(rating), grouped by movieId",Represents the number of recorded rating events for each movie. No minimum rating-count threshold is applied.
+popularity,float64,Popularity score of the movie.,Movies dataset,No transformation; retained from the original dataset.,Popularity scores may differ based on the movie.
+budget,float64,Reported production budget.,Movies dataset,No transformation; retained from the original dataset.,Some of the budget entries contain zeros. This could be due to missing or unreported information.
+revenue,float64,Reported movie revenue.,Movies dataset,No transformation; retained from the original dataset.,Some of the revenue entries contain zeros. This could be due to missing or unreported information.
+tmdbId,int64,Unique identifier in The Movie Database,Movies & Credits datasets,No transformation; retained from the original dataset.,Used to connect the Movies dataset to the Credits and Keywords datasets.
+original_title,str,Original movie title.,Movies dataset,No transformation; retained from the original dataset.,Some titles may be in languages other than English.
+director,str,Movie director.,Credits dataset,No transformation; retained from the original dataset.,Some movies do not have a director's name registered.
+top_cast,str,Leading cast members.,Credits dataset,No transformation; retained from the original dataset.,Some information about the cast is missing or restricted.
+keywords_list,str,List of words that can be associated with a movie.,Keywords dataset,No transformation; retained from the original dataset.,Some movies have keywords that are missing
