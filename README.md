@@ -1,38 +1,42 @@
-# BAN 6003 Final Project Option 1: Movies and Audience Ratings
+#Understanding Movie Ratings From Pre-Release Factors
 
-**BAN 6003: Data Management and Analytics Integration**  
-**Final Project GitHub Template**
+Ruben Ruiz-Barriga
+***Course: BAN 6003 (Data Management and Analytics Integration)***
 
-This repository contains the project starter notebook, curated data files, environment files, and output folders for the Movies final project option.
-
-Detailed project instructions, milestone requirements, due dates, rubric, report guide, and presentation guide are provided in Canvas/LMS.
+This repository contains the project  notebook, curated data files, environment files, and output folders for the final project .
 
 ## Start Here
 
-Open:
+The main project notebook is located at:
 
-```bash
-notebooks/movies_project_starter.ipynb
-```
+`notebooks/movie_final_project.ipynb`
 
-The notebook includes starter sections for:
+The notebook documents the complete project workflow, including:
 
-- loading the data
-- basic data profiling
-- Milestone 1
-- Milestone 2
-- Milestone 3
-- final interpretation, ethics, and recommendations
 
-The starter notebook is not a finished project. Replace placeholders, add your own code, explain your decisions, and build your own final report.
+1. Project Summary
+2. Business problem and analytical question
+3. Data sources and raw data description
+4. Data profiling summary
+5. Cleaning and transformation summary
+6. Integration, database, SQL and ABT construction
+7. Data dictionary and final ABT checks
+8. Modeling or analytical method
+9. Results and business interpretation
+10. Limitations, ethics and responsible use
+11. Business recommendations
+12. AI Use Disclosure
 
 ## Data
 
-The curated CSV files are in:
+The original CSV datasets used in this project are stored in the `data/` directory.
 
-```bash
-data/
-```
+The project uses the following datasets:
+
+- `movies.csv`
+- `ratings.csv`
+- `credits.csv`
+- `keywords.csv`
 
 This option uses movie metadata, user ratings, links, credits, and keywords. A common final ABT is one row per movie.
 
@@ -44,10 +48,10 @@ See `data/README.md` for row meaning, expected keys, and join guidance for each 
 
 Recommended path:
 
-1. Create your own repository from this template.
-2. Open the repository in GitHub Codespaces.
-3. Wait for dependencies to install automatically.
-4. Open the starter notebook.
+1. Clone or download the GitHub repository from this template.
+2. You can work in GitHub Codespaces or in local VS Code.
+3. Install dependencies with python -m pip install -r requirements.txt if working locally.
+4. Open notebooks/movie_final_project.ipynb.
 5. Run cells from top to bottom.
 
 Local path:
@@ -60,24 +64,21 @@ code .
 
 ## Expected Repository Organization
 
-Use the existing folders:
-
-- `notebooks/`: your project notebook
-- `data/`: provided data files
-- `outputs/`: final ABT, data dictionary, model metrics, or exported outputs
-- `reports/`: HTML report or other final report files
-
-## Final Submission
-
-Submit your GitHub repository link through Canvas.
-
-Your final repository should include:
-
-- final notebook `.ipynb`
-- HTML report exported from the notebook
-- final ABT, if required
-- data dictionary
-- model metrics or structured analysis outputs
-- presentation or recording, according to Canvas instructions
-
-If your repository is private, make sure the instructor has access before submitting the link.
+project/
+│
+├── data/
+│   └── README.md
+│
+├── notebooks/
+│   └── movie_final_project.ipynb
+│
+├── outputs/
+│   ├── movies_data_dictionary.csv
+│   ├── movies_final_abt.csv
+│   └── movies_model_metrics.csv
+│
+├── reports/
+│   └── movies_final_report.html
+│
+├── README.md
+└── requirements.txt
