@@ -3,8 +3,8 @@ movieId,int64,Unique identifier per movie.,Movies dataset,No transformation; ret
 user_rating_mean,float64,Mean audience rating per movie.,Ratings dataset,"Calculated using AVG(rating), grouped by movieId",Currently unfiltered and unordered. Ratings range from 0.5 to 5.0. Each movie has at least one recorded rating.
 user_rating_count,int64,Number of audience ratings per movie.,Ratings dataset,"Calculated using COUNT(rating), grouped by movieId",Represents the number of recorded rating events for each movie. No minimum rating-count threshold is applied.
 popularity,float64,Popularity score of the movie.,Movies dataset,No transformation; retained from the original dataset.,Popularity scores may differ based on the movie.
-budget,float64,Reported production budget.,Movies dataset,Zero values were replaced with NaN during data cleaning.,Missing values were retained in the final ABT rather than removing those movies.
-revenue,float64,Reported movie revenue.,Movies dataset,Zero values were replaced with NaN during data cleaning.,Missing values were retained in the final ABT rather than removing those movies.
+budget,float64,Reported production budget.,Movies dataset,No transformation; retained from the original dataset.,Missing values were retained in the final ABT rather than removing those movies.
+revenue,float64,Reported movie revenue.,Movies dataset,No transformation; retained from the original dataset.,Missing values were retained in the final ABT rather than removing those movies.
 tmdbId,int64,Unique identifier in The Movie Database,Movies & Credits datasets,No transformation; retained from the original dataset.,Used to connect the Movies dataset to the Credits and Keywords datasets.
 original_title,str,Original movie title.,Movies dataset,No transformation; retained from the original dataset.,Some titles may be in languages other than English.
 director,str,Movie director.,Credits dataset,No transformation; retained from the original dataset.,Some movies do not have a director's name registered.
