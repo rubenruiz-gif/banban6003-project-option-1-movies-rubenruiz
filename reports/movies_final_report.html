@@ -3,7 +3,7 @@
 <html lang="en">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>movies_project_starter</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>movie_final_project</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7802,9 +7802,9 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Understanding-Movie-Ratings-From-Pre-Release-Factors-Project">Understanding Movie Ratings From Pre-Release Factors Project<a class="anchor-link" href="#Understanding-Movie-Ratings-From-Pre-Release-Factors-Project">¶</a></h1><p>Name: Ruben Ruiz-Barriga</p>
-<p>Course: BAN 6003 (Data Managament and Analytics Integration)</p>
-<p>Date: 12/06/2026</p>
+<h1 id="Understanding-Movie-Ratings-From-Pre-Release-Factors-Project">Understanding Movie Ratings From Pre-Release Factors Project<a class="anchor-link" href="#Understanding-Movie-Ratings-From-Pre-Release-Factors-Project">¶</a></h1><p><strong>Name: Ruben Ruiz-Barriga</strong></p>
+<p><strong>Course: BAN 6003 (Data Managament and Analytics Integration)</strong></p>
+<p><strong>Date: 12/08/2026</strong></p>
 </div>
 </div>
 </div>
@@ -7816,18 +7816,30 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Table-of-Contents">Table of Contents<a class="anchor-link" href="#Table-of-Contents">¶</a></h2><ol>
-<li>Project Summary</li>
-<li>Business problem and analytical question</li>
-<li>Data sources and raw data description</li>
-<li>Data profiling summary</li>
-<li>Cleaning and transformation summary</li>
-<li>Integration, database, SQL and ABT construction</li>
-<li>Data dictionary and final ABT checks</li>
-<li>Modeling or analytical method</li>
-<li>Results and business interpretation</li>
-<li>Limitations, ethics and responsible use</li>
-<li>Business recommendations</li>
-<li>AI Use Disclosure</li>
+<li><p>Project summary.</p>
+</li>
+<li><p>Business problem and analytical question.</p>
+</li>
+<li><p>Data sources and raw data description.</p>
+</li>
+<li><p>Data profiling summary.</p>
+</li>
+<li><p>Cleaning and transformation summary.</p>
+</li>
+<li><p>Integration, database, SQL and ABT construction.</p>
+</li>
+<li><p>Data dictionary and final ABT checks.</p>
+</li>
+<li><p>Modeling or analytical method.</p>
+</li>
+<li><p>Results and business interpretation.</p>
+</li>
+<li><p>Limitations, ethics and responsible use.</p>
+</li>
+<li><p>Business recommendations.</p>
+</li>
+<li><p>AI use disclosure.</p>
+</li>
 </ol>
 </div>
 </div>
@@ -7839,7 +7851,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.-Project-Summary">1. Project Summary<a class="anchor-link" href="#1.-Project-Summary">¶</a></h2><p>The purpose of this project is to examine the factors that have an impact in average user ratings for movies prior to their release date. The data came from 4 different tables, which were cleaned through investigating zero, missing and duplicate values to create an ABT. The ABT for this project explains the key factors of one movie per row. A linear regression model was used to investigate how <code>budget</code>, <code>top_cast</code>, and <code>director</code> influenced the average user rating before the movie's release date. The main finding was that the model identifies predictive relationships between <code>budget</code>, <code>top cast</code>, and <code>director</code> having an influence on average user ratings, but it cannot prove a direct association between them. The main limitation is that the model can only act on the information known prior to the movie's realese. The main recommendation is to use other pre-release predictors such as genre and audience.</p>
+<h2 id="1.-Project-Summary">1. Project Summary<a class="anchor-link" href="#1.-Project-Summary">¶</a></h2><p>The purpose of this project is to find which predictors have an impact in <strong>average user ratings</strong> for movies prior to their release date. The data came from 4 different tables, which were cleaned through investigating zero, missing and duplicate values to create the Analytical Base Table (ABT). One row of the ABT represents one movie with at least one recorded review. A linear regression model was used to investigate how the predictor variables: <code>budget</code>, <code>top_cast</code>, and <code>director</code> relate to the response variable: <strong>average user ratings</strong> before the movie's release date. The main finding of the model identified a predictive relationship between the predictors and the response variable, however it cannot prove a direct association between them. The main limitation of the model is that the model can only act on the information known prior to the movie's realese. Therefore the main recommendation is to use more pre-release predictors such as genre and audience and see if those factors can lead to an association toward <strong>average user ratings</strong>.</p>
 </div>
 </div>
 </div>
@@ -7850,7 +7862,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="2.-Business-problem-and-analytical-question">2. Business problem and analytical question<a class="anchor-link" href="#2.-Business-problem-and-analytical-question">¶</a></h2><p>The business question is which movie characteristics appear most useful to predict average user ratings before a movie's release? This question matters because part of a movie's success comes from the rating that the audience gives. Different movie companies and streaming services are competing to see who has the factors required to make movies that appeal to broader audiences.</p>
+<h2 id="2.-Business-problem-and-analytical-question">2. Business problem and analytical question<a class="anchor-link" href="#2.-Business-problem-and-analytical-question">¶</a></h2><p>The business question is which movie characteristics appear most useful to predict ***average user ratings** before a movie's release? This question matters because part of a movie's success comes from the rating that the audience gives. Different movie production companies and streaming services are competing to see who has the factors required to make movies that appeal to broader audiences. Therefore, knowing this ahead of a release date can help these companies to inform decisions on the pre-production and marketing of films.</p>
 </div>
 </div>
 </div>
@@ -7870,7 +7882,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [751]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
@@ -7909,7 +7921,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [752]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">DATA_DIR</span> <span class="o">/</span> <span class="s1">'movies_metadata.csv'</span><span class="p">)</span>
@@ -7941,7 +7953,7 @@ a.anchor-link {
 <p>The row meaning of each table is:</p>
 <pre><code>- Movies: Each row represents a different movie
 
-- Ratings: each rating represents a user's rating of a particular movie. A user can review more than one movie, hence why there are a 99,810 rows.
+- Ratings: each row represents a user's rating for a movie.
 
 - Credits: each row contains a movie's director and top cast members.
 
@@ -7967,7 +7979,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [753]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">tables</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
@@ -8453,7 +8465,7 @@ keywords: 9,082 rows x 2 columns
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [754]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">profile_rows</span> <span class="o">=</span> <span class="p">[]</span>
@@ -8476,7 +8488,7 @@ keywords: 9,082 rows x 2 columns
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[754]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[4]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8567,10 +8579,10 @@ keywords: 9,082 rows x 2 columns
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [755]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="p">[</span><span class="s2">"budget"</span><span class="p">]</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -8581,9 +8593,9 @@ keywords: 9,082 rows x 2 columns
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[755]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[5]:</div>
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>np.int64(0)</pre>
+<pre>np.int64(8483)</pre>
 </div>
 </div>
 </div>
@@ -8593,10 +8605,10 @@ keywords: 9,082 rows x 2 columns
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [756]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="p">[</span><span class="s2">"budget"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -8607,30 +8619,9 @@ keywords: 9,082 rows x 2 columns
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[756]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[6]:</div>
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>movieId                  0
-tmdbId                   0
-imdb_id                  0
-title                    0
-original_title           0
-original_language        0
-release_date             0
-runtime                  0
-budget                   0
-revenue                  0
-popularity               0
-vote_average             0
-vote_count               0
-genres                   0
-production_companies     0
-production_countries     0
-adult                    0
-status                   2
-genres_list             35
-primary_genre           35
-release_year             0
-dtype: int64</pre>
+<pre>np.int64(0)</pre>
 </div>
 </div>
 </div>
@@ -8640,10 +8631,10 @@ dtype: int64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [757]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">credits</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">credits</span><span class="p">[</span><span class="s2">"director"</span><span class="p">]</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -8654,9 +8645,9 @@ dtype: int64</pre>
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[757]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[7]:</div>
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>np.int64(0)</pre>
+<pre>np.int64(5480)</pre>
 </div>
 </div>
 </div>
@@ -8666,10 +8657,10 @@ dtype: int64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [758]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">credits</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">credits</span><span class="p">[</span><span class="s2">"director"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -8680,12 +8671,61 @@ dtype: int64</pre>
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[758]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[8]:</div>
 <div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>tmdbId       0
-director    24
-top_cast    90
-dtype: int64</pre>
+<pre>np.int64(24)</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=89a74a68">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">credits</span><span class="p">[</span><span class="s2">"top_cast"</span><span class="p">]</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[9]:</div>
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
+<pre>np.int64(244)</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=71115dd6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">credits</span><span class="p">[</span><span class="s2">"top_cast"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[10]:</div>
+<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
+<pre>np.int64(90)</pre>
 </div>
 </div>
 </div>
@@ -8697,7 +8737,10 @@ dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Data-Profiling-Summary">Data Profiling Summary<a class="anchor-link" href="#Data-Profiling-Summary">¶</a></h3><p>There are five different folders in this project. There is information regarding 9,082 movies, but the ratings and links folders contain more than 9,082 rows (movies). The summary also shows that there are no duplicate rows, but that 4 out of the 5 tables contain missing cells. Keywords has the most amount of missing cells (761), and ratings has the least amount of missing cells (0). There are no duplicate values for any of the predictors. However it is important to note that the <code>budget</code>, <code>top cast</code> and <code>director</code> predictors have missing values. No suspicious values were found.</p>
+<h3 id="Data-Profiling-Summary">Data Profiling Summary<a class="anchor-link" href="#Data-Profiling-Summary">¶</a></h3><p>There are five different tables in this project, but the <code>links</code> table will not be considered for this project.</p>
+<p>The profiling revealed that the <code>movies</code> table contains 9,082 movies, however the <code>ratings</code> folder contain more than 9,082 rows. This is due to users being able to rate more than one movie.</p>
+<p>The summary also shows that there are no duplicate rows, and that every table besides <code>ratings</code> contain missing cells. The <code>keywords</code> table has the most amount of missing cells (761), and  the <code>ratings</code> table has the least amount of missing cells (0).</p>
+<p>There are duplicate values for all of the predictors and they all have missing values. Before proceeding with the analysis these values will need to be investigated in the cleaning and transformation summary.</p>
 </div>
 </div>
 </div>
@@ -8728,7 +8771,7 @@ dtype: int64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [759]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">table_name</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">tables</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
@@ -8998,7 +9041,7 @@ Missing Values: keywords
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [760]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
@@ -9012,7 +9055,7 @@ Missing Values: keywords
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[760]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[12]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9152,11 +9195,11 @@ Missing Values: keywords
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [761]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="p">[[</span><span class="s2">"runtime"</span><span class="p">,</span> <span class="s2">"budget"</span><span class="p">,</span> <span class="s2">"revenue"</span><span class="p">]]</span> <span class="o">=</span> <span class="p">(</span>
-    <span class="n">movies</span><span class="p">[[</span><span class="s2">"runtime"</span><span class="p">,</span> <span class="s2">"budget"</span><span class="p">,</span> <span class="s2">"revenue"</span><span class="p">]]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="p">[</span><span class="s2">"budget"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">movies</span><span class="p">[[</span><span class="s2">"budget"</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
 <span class="p">)</span>
 <span class="n">movies</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
 </pre></div>
@@ -9168,184 +9211,25 @@ Missing Values: keywords
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[761]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>tmdbId</th>
-<th>imdb_id</th>
-<th>title</th>
-<th>original_title</th>
-<th>original_language</th>
-<th>release_date</th>
-<th>runtime</th>
-<th>budget</th>
-<th>revenue</th>
-<th>popularity</th>
-<th>vote_average</th>
-<th>vote_count</th>
-<th>genres</th>
-<th>production_companies</th>
-<th>production_countries</th>
-<th>adult</th>
-<th>status</th>
-<th>genres_list</th>
-<th>primary_genre</th>
-<th>release_year</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>1</td>
-<td>862</td>
-<td>tt0114709</td>
-<td>Toy Story</td>
-<td>Toy Story</td>
-<td>en</td>
-<td>1995-10-30</td>
-<td>81.0</td>
-<td>30000000.0</td>
-<td>373554033.0</td>
-<td>21.946943</td>
-<td>7.7</td>
-<td>5415.0</td>
-<td>[{'id': 16, 'name': 'Animation'}, {'id': 35, '...</td>
-<td>[{'name': 'Pixar Animation Studios', 'id': 3}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Animation|Comedy|Family</td>
-<td>Animation</td>
-<td>1995</td>
-</tr>
-<tr>
-<th>1</th>
-<td>2</td>
-<td>8844</td>
-<td>tt0113497</td>
-<td>Jumanji</td>
-<td>Jumanji</td>
-<td>en</td>
-<td>1995-12-15</td>
-<td>104.0</td>
-<td>65000000.0</td>
-<td>262797249.0</td>
-<td>17.015539</td>
-<td>6.9</td>
-<td>2413.0</td>
-<td>[{'id': 12, 'name': 'Adventure'}, {'id': 14, '...</td>
-<td>[{'name': 'TriStar Pictures', 'id': 559}, {'na...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Adventure|Fantasy|Family</td>
-<td>Adventure</td>
-<td>1995</td>
-</tr>
-<tr>
-<th>2</th>
-<td>3</td>
-<td>15602</td>
-<td>tt0113228</td>
-<td>Grumpier Old Men</td>
-<td>Grumpier Old Men</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>101.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>11.712900</td>
-<td>6.5</td>
-<td>92.0</td>
-<td>[{'id': 10749, 'name': 'Romance'}, {'id': 35, ...</td>
-<td>[{'name': 'Warner Bros.', 'id': 6194}, {'name'...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Romance|Comedy</td>
-<td>Romance</td>
-<td>1995</td>
-</tr>
-<tr>
-<th>3</th>
-<td>4</td>
-<td>31357</td>
-<td>tt0114885</td>
-<td>Waiting to Exhale</td>
-<td>Waiting to Exhale</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>127.0</td>
-<td>16000000.0</td>
-<td>81452156.0</td>
-<td>3.859495</td>
-<td>6.1</td>
-<td>34.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}, {'id': 18, 'nam...</td>
-<td>[{'name': 'Twentieth Century Fox Film Corporat...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy|Drama|Romance</td>
-<td>Comedy</td>
-<td>1995</td>
-</tr>
-<tr>
-<th>4</th>
-<td>5</td>
-<td>11862</td>
-<td>tt0113041</td>
-<td>Father of the Bride Part II</td>
-<td>Father of the Bride Part II</td>
-<td>en</td>
-<td>1995-02-10</td>
-<td>106.0</td>
-<td>NaN</td>
-<td>76578911.0</td>
-<td>8.387519</td>
-<td>5.7</td>
-<td>173.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}]</td>
-<td>[{'name': 'Sandollar Productions', 'id': 5842}...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy</td>
-<td>Comedy</td>
-<td>1995</td>
-</tr>
-</tbody>
-</table>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
+<pre>
+  <span class="ansi-cyan-fg">Cell</span><span class="ansi-cyan-fg"> </span><span class="ansi-green-fg">In[13]</span><span class="ansi-green-fg">, line 3</span>
+<span class="ansi-red-fg">    </span><span class="ansi-red-fg">)</span>
+    ^
+<span class="ansi-red-fg">SyntaxError</span><span class="ansi-red-fg">:</span> closing parenthesis ')' does not match opening parenthesis '[' on line 2
+</pre>
 </div>
 </div>
 </div>
 </div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bad56c55">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=bad56c55">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [762]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="p">[</span><span class="s2">"release_decade"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">movies</span><span class="p">[</span><span class="s2">"release_year"</span><span class="p">]</span> <span class="o">//</span> <span class="mi">10</span><span class="p">)</span> <span class="o">*</span> <span class="mi">10</span>
@@ -9356,37 +9240,12 @@ Missing Values: keywords
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>release_decade
-1900       1
-1910       6
-1920      56
-1930     148
-1940     250
-1950     341
-1960     443
-1970     549
-1980    1193
-1990    2193
-2000    2533
-2010    1369
-Name: count, dtype: int64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=37ea50ca">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=37ea50ca">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [763]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">movies</span><span class="p">[</span><span class="s2">"Short"</span><span class="p">]</span> <span class="o">=</span> <span class="n">movies</span><span class="p">[</span><span class="s2">"runtime"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">90</span>
@@ -9397,1101 +9256,6 @@ Name: count, dtype: int64</pre>
 <span class="n">display</span><span class="p">(</span><span class="n">movies</span><span class="p">[</span><span class="n">movies</span><span class="p">[</span><span class="s2">"Normal"</span><span class="p">]</span> <span class="o">==</span> <span class="kc">True</span><span class="p">])</span>
 <span class="n">display</span><span class="p">(</span><span class="n">movies</span><span class="p">[</span><span class="n">movies</span><span class="p">[</span><span class="s2">"Long"</span><span class="p">]</span> <span class="o">==</span> <span class="kc">True</span><span class="p">])</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>tmdbId</th>
-<th>imdb_id</th>
-<th>title</th>
-<th>original_title</th>
-<th>original_language</th>
-<th>release_date</th>
-<th>runtime</th>
-<th>budget</th>
-<th>revenue</th>
-<th>popularity</th>
-<th>vote_average</th>
-<th>vote_count</th>
-<th>genres</th>
-<th>production_companies</th>
-<th>production_countries</th>
-<th>adult</th>
-<th>status</th>
-<th>genres_list</th>
-<th>primary_genre</th>
-<th>release_year</th>
-<th>release_decade</th>
-<th>Short</th>
-<th>Normal</th>
-<th>Long</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>1</td>
-<td>862</td>
-<td>tt0114709</td>
-<td>Toy Story</td>
-<td>Toy Story</td>
-<td>en</td>
-<td>1995-10-30</td>
-<td>81.0</td>
-<td>30000000.0</td>
-<td>373554033.0</td>
-<td>21.946943</td>
-<td>7.7</td>
-<td>5415.0</td>
-<td>[{'id': 16, 'name': 'Animation'}, {'id': 35, '...</td>
-<td>[{'name': 'Pixar Animation Studios', 'id': 3}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Animation|Comedy|Family</td>
-<td>Animation</td>
-<td>1995</td>
-<td>1990</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>11</th>
-<td>12</td>
-<td>12110</td>
-<td>tt0112896</td>
-<td>Dracula: Dead and Loving It</td>
-<td>Dracula: Dead and Loving It</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>88.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>5.430331</td>
-<td>5.7</td>
-<td>210.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}, {'id': 27, 'nam...</td>
-<td>[{'name': 'Columbia Pictures', 'id': 5}, {'nam...</td>
-<td>[{'iso_3166_1': 'FR', 'name': 'France'}, {'iso...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy|Horror</td>
-<td>Comedy</td>
-<td>1995</td>
-<td>1990</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>12</th>
-<td>13</td>
-<td>21032</td>
-<td>tt0112453</td>
-<td>Balto</td>
-<td>Balto</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>78.0</td>
-<td>NaN</td>
-<td>11348324.0</td>
-<td>12.140733</td>
-<td>7.1</td>
-<td>423.0</td>
-<td>[{'id': 10751, 'name': 'Family'}, {'id': 16, '...</td>
-<td>[{'name': 'Universal Pictures', 'id': 33}, {'n...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Family|Animation|Adventure</td>
-<td>Family</td>
-<td>1995</td>
-<td>1990</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>32</th>
-<td>34</td>
-<td>9598</td>
-<td>tt0112431</td>
-<td>Babe</td>
-<td>Babe</td>
-<td>en</td>
-<td>1995-07-18</td>
-<td>89.0</td>
-<td>30000000.0</td>
-<td>254134910.0</td>
-<td>14.404764</td>
-<td>6.0</td>
-<td>756.0</td>
-<td>[{'id': 14, 'name': 'Fantasy'}, {'id': 18, 'na...</td>
-<td>[{'name': 'Universal Pictures', 'id': 33}, {'n...</td>
-<td>[{'iso_3166_1': 'AU', 'name': 'Australia'}, {'...</td>
-<td>False</td>
-<td>Released</td>
-<td>Fantasy|Drama|Comedy|Family</td>
-<td>Fantasy</td>
-<td>1995</td>
-<td>1990</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>35</th>
-<td>37</td>
-<td>139405</td>
-<td>tt0112286</td>
-<td>Across the Sea of Time</td>
-<td>Across the Sea of Time</td>
-<td>en</td>
-<td>1995-10-20</td>
-<td>51.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>0.114469</td>
-<td>3.5</td>
-<td>2.0</td>
-<td>[{'id': 12, 'name': 'Adventure'}, {'id': 36, '...</td>
-<td>[{'name': 'Sony New Technologies', 'id': 53390}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Adventure|History|Drama|Family</td>
-<td>Adventure</td>
-<td>1995</td>
-<td>1990</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>...</th>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-</tr>
-<tr>
-<th>9070</th>
-<td>161084</td>
-<td>368620</td>
-<td>tt4465220</td>
-<td>My Friend Rockefeller</td>
-<td>My Friend Rockefeller</td>
-<td>en</td>
-<td>2015-07-04</td>
-<td>87.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>0.614048</td>
-<td>6.2</td>
-<td>9.0</td>
-<td>[{'id': 99, 'name': 'Documentary'}]</td>
-<td>[]</td>
-<td>[]</td>
-<td>False</td>
-<td>Released</td>
-<td>Documentary</td>
-<td>Documentary</td>
-<td>2015</td>
-<td>2010</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9071</th>
-<td>161155</td>
-<td>401387</td>
-<td>tt5794766</td>
-<td>Sunspring</td>
-<td>Sunspring</td>
-<td>en</td>
-<td>2016-06-09</td>
-<td>9.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>1.124787</td>
-<td>6.6</td>
-<td>7.0</td>
-<td>[{'id': 878, 'name': 'Science Fiction'}]</td>
-<td>[{'name': 'End Cue', 'id': 65906}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Science Fiction</td>
-<td>Science Fiction</td>
-<td>2016</td>
-<td>2010</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9075</th>
-<td>161830</td>
-<td>314420</td>
-<td>tt3732950</td>
-<td>Body</td>
-<td>Body</td>
-<td>en</td>
-<td>2015-01-25</td>
-<td>75.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>6.236714</td>
-<td>5.0</td>
-<td>16.0</td>
-<td>[{'id': 18, 'name': 'Drama'}, {'id': 53, 'name...</td>
-<td>[{'name': 'Oscilloscope Laboratories', 'id': 4...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Drama|Thriller</td>
-<td>Drama</td>
-<td>2015</td>
-<td>2010</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9076</th>
-<td>161918</td>
-<td>390989</td>
-<td>tt4831420</td>
-<td>Sharknado 4: The 4th Awakens</td>
-<td>Sharknado 4: The 4th Awakens</td>
-<td>en</td>
-<td>2016-07-31</td>
-<td>85.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>4.574494</td>
-<td>4.3</td>
-<td>88.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}, {'id': 27, 'nam...</td>
-<td>[{'name': 'The Asylum', 'id': 1311}, {'name': ...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy|Horror|Science Fiction</td>
-<td>Comedy</td>
-<td>2016</td>
-<td>2010</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9077</th>
-<td>161944</td>
-<td>159550</td>
-<td>tt0255313</td>
-<td>The Last Brickmaker in America</td>
-<td>The Last Brickmaker in America</td>
-<td>en</td>
-<td>2001-09-23</td>
-<td>85.0</td>
-<td>8000000.0</td>
-<td>NaN</td>
-<td>0.038998</td>
-<td>7.0</td>
-<td>1.0</td>
-<td>[{'id': 18, 'name': 'Drama'}]</td>
-<td>[{'name': 'Nasser Entertainment', 'id': 35802}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Drama</td>
-<td>Drama</td>
-<td>2001</td>
-<td>2000</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-</tr>
-</tbody>
-</table>
-<p>1561 rows × 25 columns</p>
-</div>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>tmdbId</th>
-<th>imdb_id</th>
-<th>title</th>
-<th>original_title</th>
-<th>original_language</th>
-<th>release_date</th>
-<th>runtime</th>
-<th>budget</th>
-<th>revenue</th>
-<th>popularity</th>
-<th>vote_average</th>
-<th>vote_count</th>
-<th>genres</th>
-<th>production_companies</th>
-<th>production_countries</th>
-<th>adult</th>
-<th>status</th>
-<th>genres_list</th>
-<th>primary_genre</th>
-<th>release_year</th>
-<th>release_decade</th>
-<th>Short</th>
-<th>Normal</th>
-<th>Long</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>1</th>
-<td>2</td>
-<td>8844</td>
-<td>tt0113497</td>
-<td>Jumanji</td>
-<td>Jumanji</td>
-<td>en</td>
-<td>1995-12-15</td>
-<td>104.0</td>
-<td>65000000.0</td>
-<td>262797249.0</td>
-<td>17.015539</td>
-<td>6.9</td>
-<td>2413.0</td>
-<td>[{'id': 12, 'name': 'Adventure'}, {'id': 14, '...</td>
-<td>[{'name': 'TriStar Pictures', 'id': 559}, {'na...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Adventure|Fantasy|Family</td>
-<td>Adventure</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>2</th>
-<td>3</td>
-<td>15602</td>
-<td>tt0113228</td>
-<td>Grumpier Old Men</td>
-<td>Grumpier Old Men</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>101.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>11.712900</td>
-<td>6.5</td>
-<td>92.0</td>
-<td>[{'id': 10749, 'name': 'Romance'}, {'id': 35, ...</td>
-<td>[{'name': 'Warner Bros.', 'id': 6194}, {'name'...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Romance|Comedy</td>
-<td>Romance</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>4</th>
-<td>5</td>
-<td>11862</td>
-<td>tt0113041</td>
-<td>Father of the Bride Part II</td>
-<td>Father of the Bride Part II</td>
-<td>en</td>
-<td>1995-02-10</td>
-<td>106.0</td>
-<td>NaN</td>
-<td>76578911.0</td>
-<td>8.387519</td>
-<td>5.7</td>
-<td>173.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}]</td>
-<td>[{'name': 'Sandollar Productions', 'id': 5842}...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy</td>
-<td>Comedy</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>7</th>
-<td>8</td>
-<td>45325</td>
-<td>tt0112302</td>
-<td>Tom and Huck</td>
-<td>Tom and Huck</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>97.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>2.561161</td>
-<td>5.4</td>
-<td>45.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 12, 'nam...</td>
-<td>[{'name': 'Walt Disney Pictures', 'id': 2}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Adventure|Drama|Family</td>
-<td>Action</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>8</th>
-<td>9</td>
-<td>9091</td>
-<td>tt0114576</td>
-<td>Sudden Death</td>
-<td>Sudden Death</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>106.0</td>
-<td>35000000.0</td>
-<td>64350171.0</td>
-<td>5.231580</td>
-<td>5.5</td>
-<td>174.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 12, 'nam...</td>
-<td>[{'name': 'Universal Pictures', 'id': 33}, {'n...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Adventure|Thriller</td>
-<td>Action</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>...</th>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-</tr>
-<tr>
-<th>9072</th>
-<td>161336</td>
-<td>373348</td>
-<td>tt5278462</td>
-<td>Author: The JT LeRoy Story</td>
-<td>Author: The JT LeRoy Story</td>
-<td>en</td>
-<td>2016-01-22</td>
-<td>110.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>0.428899</td>
-<td>6.2</td>
-<td>9.0</td>
-<td>[{'id': 99, 'name': 'Documentary'}]</td>
-<td>[]</td>
-<td>[]</td>
-<td>False</td>
-<td>Released</td>
-<td>Documentary</td>
-<td>Documentary</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9073</th>
-<td>161582</td>
-<td>338766</td>
-<td>tt2582782</td>
-<td>Hell or High Water</td>
-<td>Hell or High Water</td>
-<td>en</td>
-<td>2016-08-12</td>
-<td>102.0</td>
-<td>12000000.0</td>
-<td>37589296.0</td>
-<td>12.565896</td>
-<td>7.2</td>
-<td>1304.0</td>
-<td>[{'id': 80, 'name': 'Crime'}, {'id': 18, 'name...</td>
-<td>[{'name': 'Sidney Kimmel Entertainment', 'id':...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Crime|Drama|Thriller|Western</td>
-<td>Crime</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9074</th>
-<td>161594</td>
-<td>390734</td>
-<td>tt5595168</td>
-<td>Kingsglaive: Final Fantasy XV</td>
-<td>キングスグレイブ ファイナルファンタジーXV</td>
-<td>ja</td>
-<td>2016-07-09</td>
-<td>115.0</td>
-<td>NaN</td>
-<td>269980.0</td>
-<td>7.692445</td>
-<td>6.8</td>
-<td>201.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 16, 'nam...</td>
-<td>[{'name': 'Square Enix', 'id': 10038}, {'name'...</td>
-<td>[{'iso_3166_1': 'JP', 'name': 'Japan'}, {'iso_...</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Animation|Adventure|Drama|Fantasy</td>
-<td>Action</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9080</th>
-<td>163056</td>
-<td>315011</td>
-<td>tt4262980</td>
-<td>Shin Godzilla</td>
-<td>シン・ゴジラ</td>
-<td>ja</td>
-<td>2016-07-29</td>
-<td>120.0</td>
-<td>15000000.0</td>
-<td>77000000.0</td>
-<td>9.285519</td>
-<td>6.6</td>
-<td>152.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 12, 'nam...</td>
-<td>[{'name': 'Cine Bazar', 'id': 5896}, {'name': ...</td>
-<td>[{'iso_3166_1': 'JP', 'name': 'Japan'}]</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Adventure|Drama|Horror|Science Fiction</td>
-<td>Action</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-<tr>
-<th>9081</th>
-<td>163949</td>
-<td>391698</td>
-<td>tt2531318</td>
-<td>The Beatles: Eight Days a Week - The Touring Y...</td>
-<td>The Beatles: Eight Days a Week - The Touring Y...</td>
-<td>en</td>
-<td>2016-09-15</td>
-<td>99.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>7.078301</td>
-<td>7.6</td>
-<td>92.0</td>
-<td>[{'id': 99, 'name': 'Documentary'}, {'id': 104...</td>
-<td>[{'name': 'Imagine Entertainment', 'id': 23}, ...</td>
-<td>[{'iso_3166_1': 'GB', 'name': 'United Kingdom'...</td>
-<td>False</td>
-<td>Released</td>
-<td>Documentary|Music</td>
-<td>Documentary</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-</tr>
-</tbody>
-</table>
-<p>5844 rows × 25 columns</p>
-</div>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>tmdbId</th>
-<th>imdb_id</th>
-<th>title</th>
-<th>original_title</th>
-<th>original_language</th>
-<th>release_date</th>
-<th>runtime</th>
-<th>budget</th>
-<th>revenue</th>
-<th>popularity</th>
-<th>vote_average</th>
-<th>vote_count</th>
-<th>genres</th>
-<th>production_companies</th>
-<th>production_countries</th>
-<th>adult</th>
-<th>status</th>
-<th>genres_list</th>
-<th>primary_genre</th>
-<th>release_year</th>
-<th>release_decade</th>
-<th>Short</th>
-<th>Normal</th>
-<th>Long</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>3</th>
-<td>4</td>
-<td>31357</td>
-<td>tt0114885</td>
-<td>Waiting to Exhale</td>
-<td>Waiting to Exhale</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>127.0</td>
-<td>16000000.0</td>
-<td>81452156.0</td>
-<td>3.859495</td>
-<td>6.1</td>
-<td>34.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}, {'id': 18, 'nam...</td>
-<td>[{'name': 'Twentieth Century Fox Film Corporat...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy|Drama|Romance</td>
-<td>Comedy</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>5</th>
-<td>6</td>
-<td>949</td>
-<td>tt0113277</td>
-<td>Heat</td>
-<td>Heat</td>
-<td>en</td>
-<td>1995-12-15</td>
-<td>170.0</td>
-<td>60000000.0</td>
-<td>187436818.0</td>
-<td>17.924927</td>
-<td>7.7</td>
-<td>1886.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 80, 'nam...</td>
-<td>[{'name': 'Regency Enterprises', 'id': 508}, {...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Crime|Drama|Thriller</td>
-<td>Action</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>6</th>
-<td>7</td>
-<td>11860</td>
-<td>tt0114319</td>
-<td>Sabrina</td>
-<td>Sabrina</td>
-<td>en</td>
-<td>1995-12-15</td>
-<td>127.0</td>
-<td>58000000.0</td>
-<td>NaN</td>
-<td>6.677277</td>
-<td>6.2</td>
-<td>141.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}, {'id': 10749, '...</td>
-<td>[{'name': 'Paramount Pictures', 'id': 4}, {'na...</td>
-<td>[{'iso_3166_1': 'DE', 'name': 'Germany'}, {'is...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy|Romance</td>
-<td>Comedy</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>9</th>
-<td>10</td>
-<td>710</td>
-<td>tt0113189</td>
-<td>GoldenEye</td>
-<td>GoldenEye</td>
-<td>en</td>
-<td>1995-11-16</td>
-<td>130.0</td>
-<td>58000000.0</td>
-<td>352194034.0</td>
-<td>14.686036</td>
-<td>6.6</td>
-<td>1194.0</td>
-<td>[{'id': 12, 'name': 'Adventure'}, {'id': 28, '...</td>
-<td>[{'name': 'United Artists', 'id': 60}, {'name'...</td>
-<td>[{'iso_3166_1': 'GB', 'name': 'United Kingdom'...</td>
-<td>False</td>
-<td>Released</td>
-<td>Adventure|Action|Thriller</td>
-<td>Adventure</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>13</th>
-<td>14</td>
-<td>10858</td>
-<td>tt0113987</td>
-<td>Nixon</td>
-<td>Nixon</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>192.0</td>
-<td>44000000.0</td>
-<td>13681765.0</td>
-<td>5.092000</td>
-<td>7.1</td>
-<td>72.0</td>
-<td>[{'id': 36, 'name': 'History'}, {'id': 18, 'na...</td>
-<td>[{'name': 'Hollywood Pictures', 'id': 915}, {'...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>History|Drama</td>
-<td>History</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>...</th>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-</tr>
-<tr>
-<th>9053</th>
-<td>159093</td>
-<td>291805</td>
-<td>tt3110958</td>
-<td>Now You See Me 2</td>
-<td>Now You See Me 2</td>
-<td>en</td>
-<td>2016-06-02</td>
-<td>129.0</td>
-<td>90000000.0</td>
-<td>334901337.0</td>
-<td>39.540653</td>
-<td>6.7</td>
-<td>3362.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 12, 'nam...</td>
-<td>[{'name': 'Summit Entertainment', 'id': 491}, ...</td>
-<td>[{'iso_3166_1': 'CA', 'name': 'Canada'}, {'iso...</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Adventure|Comedy|Crime|Mystery</td>
-<td>Action</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>9057</th>
-<td>159858</td>
-<td>259693</td>
-<td>tt3065204</td>
-<td>The Conjuring 2</td>
-<td>The Conjuring 2</td>
-<td>en</td>
-<td>2016-05-13</td>
-<td>134.0</td>
-<td>40000000.0</td>
-<td>320170008.0</td>
-<td>14.767317</td>
-<td>7.0</td>
-<td>2018.0</td>
-<td>[{'id': 27, 'name': 'Horror'}]</td>
-<td>[{'name': 'New Line Cinema', 'id': 12}, {'name...</td>
-<td>[{'iso_3166_1': 'CA', 'name': 'Canada'}, {'iso...</td>
-<td>False</td>
-<td>Released</td>
-<td>Horror</td>
-<td>Horror</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>9061</th>
-<td>160438</td>
-<td>324668</td>
-<td>tt4196776</td>
-<td>Jason Bourne</td>
-<td>Jason Bourne</td>
-<td>en</td>
-<td>2016-07-27</td>
-<td>123.0</td>
-<td>120000000.0</td>
-<td>415484914.0</td>
-<td>19.133256</td>
-<td>5.9</td>
-<td>2386.0</td>
-<td>[{'id': 28, 'name': 'Action'}, {'id': 53, 'nam...</td>
-<td>[{'name': 'The Kennedy/Marshall Company', 'id'...</td>
-<td>[{'iso_3166_1': 'GB', 'name': 'United Kingdom'...</td>
-<td>False</td>
-<td>Released</td>
-<td>Action|Thriller</td>
-<td>Action</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>9078</th>
-<td>162542</td>
-<td>392572</td>
-<td>tt5165344</td>
-<td>Rustom</td>
-<td>रुस्तम</td>
-<td>hi</td>
-<td>2016-08-12</td>
-<td>150.0</td>
-<td>1000000.0</td>
-<td>NaN</td>
-<td>7.333139</td>
-<td>7.3</td>
-<td>25.0</td>
-<td>[{'id': 53, 'name': 'Thriller'}, {'id': 10749,...</td>
-<td>[{'name': 'KriArj Entertainment', 'id': 91689}]</td>
-<td>[{'iso_3166_1': 'IN', 'name': 'India'}]</td>
-<td>False</td>
-<td>Released</td>
-<td>Thriller|Romance</td>
-<td>Thriller</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-<tr>
-<th>9079</th>
-<td>162672</td>
-<td>402672</td>
-<td>tt3859980</td>
-<td>Mohenjo Daro</td>
-<td>Mohenjo Daro</td>
-<td>hi</td>
-<td>2016-08-11</td>
-<td>155.0</td>
-<td>15050000.0</td>
-<td>16180000.0</td>
-<td>1.423358</td>
-<td>6.7</td>
-<td>26.0</td>
-<td>[{'id': 12, 'name': 'Adventure'}, {'id': 18, '...</td>
-<td>[{'name': 'UTV Motion Pictures', 'id': 2320}, ...</td>
-<td>[{'iso_3166_1': 'IN', 'name': 'India'}]</td>
-<td>False</td>
-<td>Released</td>
-<td>Adventure|Drama|History|Romance</td>
-<td>Adventure</td>
-<td>2016</td>
-<td>2010</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-</tr>
-</tbody>
-</table>
-<p>1657 rows × 25 columns</p>
-</div>
 </div>
 </div>
 </div>
@@ -10507,12 +9271,12 @@ Name: count, dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5346e2f0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=5346e2f0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [764]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">missing_ratings</span> <span class="o">=</span> <span class="n">ratings</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
@@ -10524,36 +9288,12 @@ Name: count, dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Missing values by column:
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>userId             0
-movieId            0
-rating             0
-timestamp          0
-rating_datetime    0
-dtype: int64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=11304623">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=11304623">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [765]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Complete duplicate rows:"</span><span class="p">,</span>
@@ -10566,26 +9306,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Complete duplicate rows: 0
-Duplicate userId/movieId combinations: 0
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c0b7365e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c0b7365e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [766]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">display</span><span class="p">(</span><span class="n">ratings</span><span class="p">[</span><span class="s2">"rating"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">())</span>
@@ -10594,59 +9320,16 @@ Duplicate userId/movieId combinations: 0
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>count    99810.000000
-mean         3.542972
-std          1.057939
-min          0.500000
-25%          3.000000
-50%          4.000000
-75%          4.000000
-max          5.000000
-Name: rating, dtype: float64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=73a12832">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=73a12832">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [767]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">display</span><span class="p">(</span><span class="n">ratings</span><span class="p">[</span><span class="s2">"rating"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">())</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>rating
-0.5     1097
-1.0     3322
-1.5     1685
-2.0     7263
-2.5     4446
-3.0    20039
-3.5    10512
-4.0    28705
-4.5     7698
-5.0    15043
-Name: count, dtype: int64</pre>
 </div>
 </div>
 </div>
@@ -10662,12 +9345,12 @@ Name: count, dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cd3d4072">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cd3d4072">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [768]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">missing_credits</span> <span class="o">=</span> <span class="n">credits</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
@@ -10679,51 +9362,17 @@ Name: count, dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Missing values in Credits:
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>top_cast    90
-director    24
-dtype: int64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5d807792">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=5d807792">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [769]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Duplicate tmdbId values:"</span><span class="p">,</span>
       <span class="n">credits</span><span class="p">[</span><span class="s2">"tmdbId"</span><span class="p">]</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Duplicate tmdbId values: 0
-</pre>
 </div>
 </div>
 </div>
@@ -10739,12 +9388,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3d75b023">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3d75b023">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [770]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">missing_keywords</span> <span class="o">=</span> <span class="n">keywords</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
@@ -10756,51 +9405,17 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Missing values in Keywords:
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>keywords_list    761
-dtype: int64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4e4c3d56">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=4e4c3d56">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [771]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Movies with keywords:"</span><span class="p">,</span> <span class="n">keywords</span><span class="p">[</span><span class="s2">"keywords_list"</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Movies without keywords:"</span><span class="p">,</span> <span class="n">keywords</span><span class="p">[</span><span class="s2">"keywords_list"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Movies with keywords: 8321
-Movies without keywords: 761
-</pre>
 </div>
 </div>
 </div>
@@ -10813,7 +9428,7 @@ Movies without keywords: 761
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Cleaning-and-Transforming-Documentation:">Cleaning and Transforming Documentation:<a class="anchor-link" href="#Cleaning-and-Transforming-Documentation:">¶</a></h3><p>First review all four datasets (<code>Movies</code>, <code>Ratings</code>, <code>Credits</code>, and <code>Keywords</code>) to understand their structure and identify any data quality issues.</p>
-<p>For the <code>movies</code> table the summary statistics was displayed and used them to count how many zero values there were for <code>runtimes</code>, <code>budgets</code>, and <code>revenues</code>. Once they were found, the entries were replaced with NaN. Then four new variables were created: <code>release_decade</code>, <code>Short</code>, <code>Normal</code> and <code>Long</code>. These variables facilitated the categorization of movies by release period and runtime.</p>
+<p>For the <code>movies</code> table the summary statistics was displayed and used them to count how many zero values there were for <code>budget</code>. Once they were found, the entries were replaced with NaN. Then four new variables were created: <code>release_decade</code>, <code>Short</code>, <code>Normal</code> and <code>Long</code>. These variables facilitated the categorization of movies by release period and runtime.</p>
 <p>For the <code>ratings</code> table the missing values per column were displayed but every column passed the check. Then the <code>rating</code> summary statistics and value counts were displayed to examine the distribution of ratings given and identify the range of values in the dataset. The movie ratings range from 0.5 to 5.0.</p>
 <p>For the <code>credits</code> table a new variable (<code>missing_credits</code>) was created, and the missing values for both top cast and director were displayed. The results revealed that <code>director</code> had 24 missing entries and <code>top_cast</code> had 90 missing entries. These entries were retained, since these are potential explanatory variables for our research question. Additionally, there was a check to see if there were any duplicate <code>tmdbId</code> values, but there were none.</p>
 <p>For <code>keywords</code> table a new variable (<code>missing_keywords</code>) was created, and the missing values for <code>keywords_list</code> were displayed. The results revealed that there were 761 missing entries.</p>
@@ -10831,12 +9446,12 @@ Movies without keywords: 761
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a823e3ed">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=a823e3ed">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [772]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">table_name</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">tables</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
@@ -10860,41 +9475,6 @@ Movies without keywords: 761
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Duplicate Checks: movies
-Total duplicate rows: 0
-Duplicate movieId: 0
-Duplicate tmdbId: 0
-
-Duplicate Checks: ratings
-Total duplicate rows: 0
-Duplicate movieId: 90785
-Duplicate userId-movieId pairs: 0
-
-Duplicate Checks: links
-Total duplicate rows: 0
-Duplicate movieId: 0
-Duplicate tmdbId: 12
-
-Duplicate Checks: credits
-Total duplicate rows: 0
-Duplicate tmdbId: 0
-
-Duplicate Checks: keywords
-Total duplicate rows: 0
-Duplicate tmdbId: 0
-</pre>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d70a3bc4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -10906,12 +9486,12 @@ Duplicate tmdbId: 0
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=632bdcca">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=632bdcca">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [773]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">for</span> <span class="n">table_name</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">tables</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
@@ -10927,440 +9507,6 @@ Duplicate tmdbId: 0
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Data Types: movies
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>Column</th>
-<th>Data Type</th>
-<th>Non-Missing Values</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>movieId</td>
-<td>int64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>1</th>
-<td>tmdbId</td>
-<td>int64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>2</th>
-<td>imdb_id</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>3</th>
-<td>title</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>4</th>
-<td>original_title</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>5</th>
-<td>original_language</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>6</th>
-<td>release_date</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>7</th>
-<td>runtime</td>
-<td>float64</td>
-<td>9062</td>
-</tr>
-<tr>
-<th>8</th>
-<td>budget</td>
-<td>float64</td>
-<td>4639</td>
-</tr>
-<tr>
-<th>9</th>
-<td>revenue</td>
-<td>float64</td>
-<td>4760</td>
-</tr>
-<tr>
-<th>10</th>
-<td>popularity</td>
-<td>float64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>11</th>
-<td>vote_average</td>
-<td>float64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>12</th>
-<td>vote_count</td>
-<td>float64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>13</th>
-<td>genres</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>14</th>
-<td>production_companies</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>15</th>
-<td>production_countries</td>
-<td>str</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>16</th>
-<td>adult</td>
-<td>bool</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>17</th>
-<td>status</td>
-<td>str</td>
-<td>9080</td>
-</tr>
-<tr>
-<th>18</th>
-<td>genres_list</td>
-<td>str</td>
-<td>9047</td>
-</tr>
-<tr>
-<th>19</th>
-<td>primary_genre</td>
-<td>str</td>
-<td>9047</td>
-</tr>
-<tr>
-<th>20</th>
-<td>release_year</td>
-<td>int64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>21</th>
-<td>release_decade</td>
-<td>int64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>22</th>
-<td>Short</td>
-<td>bool</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>23</th>
-<td>Normal</td>
-<td>bool</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>24</th>
-<td>Long</td>
-<td>bool</td>
-<td>9082</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Data Types: ratings
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>Column</th>
-<th>Data Type</th>
-<th>Non-Missing Values</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>userId</td>
-<td>int64</td>
-<td>99810</td>
-</tr>
-<tr>
-<th>1</th>
-<td>movieId</td>
-<td>int64</td>
-<td>99810</td>
-</tr>
-<tr>
-<th>2</th>
-<td>rating</td>
-<td>float64</td>
-<td>99810</td>
-</tr>
-<tr>
-<th>3</th>
-<td>timestamp</td>
-<td>int64</td>
-<td>99810</td>
-</tr>
-<tr>
-<th>4</th>
-<td>rating_datetime</td>
-<td>datetime64[us]</td>
-<td>99810</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Data Types: links
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>Column</th>
-<th>Data Type</th>
-<th>Non-Missing Values</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>movieId</td>
-<td>int64</td>
-<td>9125</td>
-</tr>
-<tr>
-<th>1</th>
-<td>imdbId</td>
-<td>int64</td>
-<td>9125</td>
-</tr>
-<tr>
-<th>2</th>
-<td>tmdbId</td>
-<td>float64</td>
-<td>9112</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Data Types: credits
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>Column</th>
-<th>Data Type</th>
-<th>Non-Missing Values</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>tmdbId</td>
-<td>int64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>1</th>
-<td>director</td>
-<td>str</td>
-<td>9058</td>
-</tr>
-<tr>
-<th>2</th>
-<td>top_cast</td>
-<td>str</td>
-<td>8992</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Data Types: keywords
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>Column</th>
-<th>Data Type</th>
-<th>Non-Missing Values</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>tmdbId</td>
-<td>int64</td>
-<td>9082</td>
-</tr>
-<tr>
-<th>1</th>
-<td>keywords_list</td>
-<td>str</td>
-<td>8321</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e5fd4d7a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -11368,7 +9514,7 @@ Data Types: keywords
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Documentation: Checked for complete duplicate rows in <code>Ratings</code>, duplicate <code>userId</code> and <code>movieId</code> combinations in <code>Ratings</code>, and for duplicate tmdbId values in <code>Credits</code> and <code>Keywords</code>. These checks helped establish whether the datasets had the needed structure and whether the identifiers could be used reliably for joining.</p>
+<p>Documentation: Checked for complete duplicate rows and duplicate <code>userId</code> and <code>movieId</code> combinations in <code>ratings</code>, as well as for duplicate tmdbId values in <code>credits</code> and <code>keywords</code>. These checks helped establish whether the datasets had the needed structure and if the identifiers could be used reliably for joining.</p>
 </div>
 </div>
 </div>
@@ -11383,12 +9529,12 @@ Data Types: keywords
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9e858838">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=9e858838">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [774]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">categorical_columns</span> <span class="o">=</span> <span class="p">[</span>
@@ -11411,74 +9557,12 @@ Data Types: keywords
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Categorical Variable: genres_list
-Unique values: 1694
-
-Most frequent values:
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>genres_list
-Drama                   732
-Comedy                  554
-Drama|Romance           375
-Comedy|Drama            314
-Documentary             268
-Comedy|Romance          266
-Comedy|Drama|Romance    245
-Horror                  140
-Horror|Thriller         116
-Drama|Thriller          112
-Name: count, dtype: int64</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Categorical Variable: primary_genre
-Unique values: 20
-
-Most frequent values:
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>primary_genre
-Drama          2413
-Comedy         2168
-Action         1177
-Adventure       517
-Horror          497
-Crime           417
-Documentary     383
-Thriller        263
-Fantasy         244
-Animation       236
-Name: count, dtype: int64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0a660d2c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=0a660d2c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [775]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">text_columns</span> <span class="o">=</span> <span class="p">[</span>
@@ -11499,35 +9583,6 @@ Name: count, dtype: int64</pre>
         <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Sample values:"</span><span class="p">)</span>
         <span class="n">display</span><span class="p">(</span><span class="n">movies</span><span class="p">[</span><span class="n">column</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-Text Variable: original_title
-Missing values: 0
-Average text length: 15.66
-
-Sample values:
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>0                      Toy Story
-1                        Jumanji
-2               Grumpier Old Men
-3              Waiting to Exhale
-4    Father of the Bride Part II
-Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
@@ -11554,12 +9609,12 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=65aa1e98">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=65aa1e98">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [776]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">audience_rating</span> <span class="o">=</span> <span class="p">(</span>
@@ -11578,80 +9633,12 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>avg_rating</th>
-<th>rating_count</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>1</td>
-<td>3.872470</td>
-<td>247</td>
-</tr>
-<tr>
-<th>1</th>
-<td>2</td>
-<td>3.401869</td>
-<td>107</td>
-</tr>
-<tr>
-<th>2</th>
-<td>3</td>
-<td>3.161017</td>
-<td>59</td>
-</tr>
-<tr>
-<th>3</th>
-<td>4</td>
-<td>2.384615</td>
-<td>13</td>
-</tr>
-<tr>
-<th>4</th>
-<td>5</td>
-<td>3.267857</td>
-<td>56</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2861004b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=2861004b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [777]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">display</span><span class="p">(</span>
@@ -11662,89 +9649,12 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>avg_rating</th>
-<th>rating_count</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>count</th>
-<td>9025.000000</td>
-<td>9025.000000</td>
-</tr>
-<tr>
-<th>mean</th>
-<td>3.290203</td>
-<td>11.059280</td>
-</tr>
-<tr>
-<th>std</th>
-<td>0.881612</td>
-<td>24.095433</td>
-</tr>
-<tr>
-<th>min</th>
-<td>0.500000</td>
-<td>1.000000</td>
-</tr>
-<tr>
-<th>25%</th>
-<td>2.833333</td>
-<td>1.000000</td>
-</tr>
-<tr>
-<th>50%</th>
-<td>3.500000</td>
-<td>3.000000</td>
-</tr>
-<tr>
-<th>75%</th>
-<td>3.961538</td>
-<td>9.000000</td>
-</tr>
-<tr>
-<th>max</th>
-<td>5.000000</td>
-<td>341.000000</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7458819c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=7458819c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [778]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">rating_summary</span> <span class="o">=</span> <span class="p">(</span>
@@ -11780,272 +9690,6 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[778]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>tmdbId</th>
-<th>imdb_id</th>
-<th>title</th>
-<th>original_title</th>
-<th>original_language</th>
-<th>release_date</th>
-<th>runtime</th>
-<th>budget</th>
-<th>revenue</th>
-<th>popularity</th>
-<th>vote_average</th>
-<th>vote_count</th>
-<th>genres</th>
-<th>production_companies</th>
-<th>production_countries</th>
-<th>adult</th>
-<th>status</th>
-<th>genres_list</th>
-<th>primary_genre</th>
-<th>release_year</th>
-<th>release_decade</th>
-<th>Short</th>
-<th>Normal</th>
-<th>Long</th>
-<th>user_rating_mean</th>
-<th>user_rating_count</th>
-<th>user_rating_std</th>
-<th>first_rating_date</th>
-<th>last_rating_date</th>
-<th>director</th>
-<th>top_cast</th>
-<th>keywords_list</th>
-<th>has_revenue</th>
-<th>rating_target_eligible</th>
-<th>high_user_rating</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>1</td>
-<td>862</td>
-<td>tt0114709</td>
-<td>Toy Story</td>
-<td>Toy Story</td>
-<td>en</td>
-<td>1995-10-30</td>
-<td>81.0</td>
-<td>30000000.0</td>
-<td>373554033.0</td>
-<td>21.946943</td>
-<td>7.7</td>
-<td>5415.0</td>
-<td>[{'id': 16, 'name': 'Animation'}, {'id': 35, '...</td>
-<td>[{'name': 'Pixar Animation Studios', 'id': 3}]</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Animation|Comedy|Family</td>
-<td>Animation</td>
-<td>1995</td>
-<td>1990</td>
-<td>True</td>
-<td>False</td>
-<td>False</td>
-<td>3.872470</td>
-<td>247.0</td>
-<td>0.958981</td>
-<td>1996-03-30 19:00:13</td>
-<td>2016-10-06 19:55:11</td>
-<td>John Lasseter</td>
-<td>Tom Hanks|Tim Allen|Don Rickles</td>
-<td>jealousy|toy|boy|friendship|friends|rivalry|bo...</td>
-<td>1</td>
-<td>True</td>
-<td>1</td>
-</tr>
-<tr>
-<th>1</th>
-<td>2</td>
-<td>8844</td>
-<td>tt0113497</td>
-<td>Jumanji</td>
-<td>Jumanji</td>
-<td>en</td>
-<td>1995-12-15</td>
-<td>104.0</td>
-<td>65000000.0</td>
-<td>262797249.0</td>
-<td>17.015539</td>
-<td>6.9</td>
-<td>2413.0</td>
-<td>[{'id': 12, 'name': 'Adventure'}, {'id': 14, '...</td>
-<td>[{'name': 'TriStar Pictures', 'id': 559}, {'na...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Adventure|Fantasy|Family</td>
-<td>Adventure</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-<td>3.401869</td>
-<td>107.0</td>
-<td>0.880714</td>
-<td>1996-03-30 19:12:30</td>
-<td>2016-08-01 17:42:33</td>
-<td>Joe Johnston</td>
-<td>Robin Williams|Jonathan Hyde|Kirsten Dunst</td>
-<td>board game|disappearance|based on children's b...</td>
-<td>1</td>
-<td>True</td>
-<td>0</td>
-</tr>
-<tr>
-<th>2</th>
-<td>3</td>
-<td>15602</td>
-<td>tt0113228</td>
-<td>Grumpier Old Men</td>
-<td>Grumpier Old Men</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>101.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>11.712900</td>
-<td>6.5</td>
-<td>92.0</td>
-<td>[{'id': 10749, 'name': 'Romance'}, {'id': 35, ...</td>
-<td>[{'name': 'Warner Bros.', 'id': 6194}, {'name'...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Romance|Comedy</td>
-<td>Romance</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-<td>3.161017</td>
-<td>59.0</td>
-<td>1.150115</td>
-<td>1996-06-05 06:19:04</td>
-<td>2016-08-16 22:07:21</td>
-<td>Howard Deutch</td>
-<td>Walter Matthau|Jack Lemmon|Ann-Margret</td>
-<td>fishing|best friend|duringcreditsstinger|old men</td>
-<td>0</td>
-<td>True</td>
-<td>0</td>
-</tr>
-<tr>
-<th>3</th>
-<td>4</td>
-<td>31357</td>
-<td>tt0114885</td>
-<td>Waiting to Exhale</td>
-<td>Waiting to Exhale</td>
-<td>en</td>
-<td>1995-12-22</td>
-<td>127.0</td>
-<td>16000000.0</td>
-<td>81452156.0</td>
-<td>3.859495</td>
-<td>6.1</td>
-<td>34.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}, {'id': 18, 'nam...</td>
-<td>[{'name': 'Twentieth Century Fox Film Corporat...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy|Drama|Romance</td>
-<td>Comedy</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>False</td>
-<td>True</td>
-<td>2.384615</td>
-<td>13.0</td>
-<td>0.938835</td>
-<td>1996-06-10 16:45:35</td>
-<td>2004-07-27 06:14:12</td>
-<td>Forest Whitaker</td>
-<td>Whitney Houston|Angela Bassett|Loretta Devine</td>
-<td>based on novel|interracial relationship|single...</td>
-<td>1</td>
-<td>False</td>
-<td>&lt;NA&gt;</td>
-</tr>
-<tr>
-<th>4</th>
-<td>5</td>
-<td>11862</td>
-<td>tt0113041</td>
-<td>Father of the Bride Part II</td>
-<td>Father of the Bride Part II</td>
-<td>en</td>
-<td>1995-02-10</td>
-<td>106.0</td>
-<td>NaN</td>
-<td>76578911.0</td>
-<td>8.387519</td>
-<td>5.7</td>
-<td>173.0</td>
-<td>[{'id': 35, 'name': 'Comedy'}]</td>
-<td>[{'name': 'Sandollar Productions', 'id': 5842}...</td>
-<td>[{'iso_3166_1': 'US', 'name': 'United States o...</td>
-<td>False</td>
-<td>Released</td>
-<td>Comedy</td>
-<td>Comedy</td>
-<td>1995</td>
-<td>1990</td>
-<td>False</td>
-<td>True</td>
-<td>False</td>
-<td>3.267857</td>
-<td>56.0</td>
-<td>0.948512</td>
-<td>1996-04-14 14:23:59</td>
-<td>2016-08-16 22:15:47</td>
-<td>Charles Shyer</td>
-<td>Steve Martin|Diane Keaton|Martin Short</td>
-<td>baby|midlife crisis|confidence|aging|daughter|...</td>
-<td>1</td>
-<td>True</td>
-<td>0</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dcc1f993">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -12073,7 +9717,7 @@ Name: original_title, dtype: str</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [779]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">sqlite3</span>
@@ -12115,12 +9759,12 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9b28936f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=9b28936f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [780]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">movies_abt</span> <span class="o">=</span> <span class="n">duckdb_connection</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="s2">"""</span>
@@ -12155,122 +9799,6 @@ Name: original_title, dtype: str</pre>
 
 <span class="n">movies_abt</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[780]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>movieId</th>
-<th>user_rating_mean</th>
-<th>user_rating_count</th>
-<th>popularity</th>
-<th>budget</th>
-<th>revenue</th>
-<th>tmdbId</th>
-<th>original_title</th>
-<th>director</th>
-<th>top_cast</th>
-<th>keywords_list</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>1029</td>
-<td>3.702381</td>
-<td>42</td>
-<td>14.655879</td>
-<td>812000.0</td>
-<td>1600000.0</td>
-<td>11360</td>
-<td>Dumbo</td>
-<td>Samuel Armstrong</td>
-<td>Sterling Holloway|Herman Bing|John McLeish</td>
-<td>circus|mother|dream|mouse|elephant|nightmare|s...</td>
-</tr>
-<tr>
-<th>1</th>
-<td>1129</td>
-<td>3.312500</td>
-<td>48</td>
-<td>10.124544</td>
-<td>6000000.0</td>
-<td>50244700.0</td>
-<td>1103</td>
-<td>Escape from New York</td>
-<td>John Carpenter</td>
-<td>Kurt Russell|Lee Van Cleef|Ernest Borgnine</td>
-<td>taxi|street gang|usa president|war veteran|hos...</td>
-</tr>
-<tr>
-<th>2</th>
-<td>1172</td>
-<td>4.260870</td>
-<td>46</td>
-<td>14.177005</td>
-<td>NaN</td>
-<td>11990401.0</td>
-<td>11216</td>
-<td>Nuovo Cinema Paradiso</td>
-<td>Giuseppe Tornatore</td>
-<td>Philippe Noiret|Jacques Perrin|Marco Leonardi</td>
-<td>sicily|cinema|film director|kiss|coming of age...</td>
-</tr>
-<tr>
-<th>3</th>
-<td>1287</td>
-<td>3.891304</td>
-<td>46</td>
-<td>14.319743</td>
-<td>15000000.0</td>
-<td>146900000.0</td>
-<td>665</td>
-<td>Ben-Hur</td>
-<td>William Wyler</td>
-<td>Charlton Heston|Jack Hawkins|Haya Harareet</td>
-<td>roman|prince|chariot race|jerusalem|governor|p...</td>
-</tr>
-<tr>
-<th>4</th>
-<td>1339</td>
-<td>3.298077</td>
-<td>52</td>
-<td>16.777675</td>
-<td>40000000.0</td>
-<td>215862692.0</td>
-<td>6114</td>
-<td>Dracula</td>
-<td>Francis Ford Coppola</td>
-<td>Gary Oldman|Winona Ryder|Anthony Hopkins</td>
-<td>adultery|maze|vampire|bite|remake|rough sex|wa...</td>
-</tr>
-</tbody>
-</table>
-</div>
 </div>
 </div>
 </div>
@@ -12312,12 +9840,12 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a7873755">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=a7873755">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [781]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">data_dictionary</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
@@ -12457,146 +9985,6 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[781]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>column_name</th>
-<th>data_type</th>
-<th>description</th>
-<th>source</th>
-<th>transformation_or_derivation</th>
-<th>notes_or_concerns</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>movieId</td>
-<td>int64</td>
-<td>Unique identifier per movie.</td>
-<td>Movies dataset</td>
-<td>No transformation; retained from the original ...</td>
-<td>Used this as a key to join audience rating CTE...</td>
-</tr>
-<tr>
-<th>1</th>
-<td>user_rating_mean</td>
-<td>float64</td>
-<td>Mean audience rating per movie.</td>
-<td>Ratings dataset</td>
-<td>Calculated using AVG(rating), grouped by movieId</td>
-<td>Currently unfiltered and unordered. Ratings ra...</td>
-</tr>
-<tr>
-<th>2</th>
-<td>user_rating_count</td>
-<td>int64</td>
-<td>Number of audience ratings per movie.</td>
-<td>Ratings dataset</td>
-<td>Calculated using COUNT(rating), grouped by mov...</td>
-<td>Represents the number of recorded rating event...</td>
-</tr>
-<tr>
-<th>3</th>
-<td>popularity</td>
-<td>float64</td>
-<td>Popularity score of the movie.</td>
-<td>Movies dataset</td>
-<td>No transformation; retained from the original ...</td>
-<td>Popularity scores may differ based on the movie.</td>
-</tr>
-<tr>
-<th>4</th>
-<td>budget</td>
-<td>float64</td>
-<td>Reported production budget.</td>
-<td>Movies dataset</td>
-<td>Zero values were replaced with NaN during data...</td>
-<td>Missing values were retained in the final ABT ...</td>
-</tr>
-<tr>
-<th>5</th>
-<td>revenue</td>
-<td>float64</td>
-<td>Reported movie revenue.</td>
-<td>Movies dataset</td>
-<td>Zero values were replaced with NaN during data...</td>
-<td>Missing values were retained in the final ABT ...</td>
-</tr>
-<tr>
-<th>6</th>
-<td>tmdbId</td>
-<td>int64</td>
-<td>Unique identifier in The Movie Database</td>
-<td>Movies &amp; Credits datasets</td>
-<td>No transformation; retained from the original ...</td>
-<td>Used to connect the Movies dataset to the Cred...</td>
-</tr>
-<tr>
-<th>7</th>
-<td>original_title</td>
-<td>str</td>
-<td>Original movie title.</td>
-<td>Movies dataset</td>
-<td>No transformation; retained from the original ...</td>
-<td>Some titles may be in languages other than Eng...</td>
-</tr>
-<tr>
-<th>8</th>
-<td>director</td>
-<td>str</td>
-<td>Movie director.</td>
-<td>Credits dataset</td>
-<td>No transformation; retained from the original ...</td>
-<td>Some movies do not have a director's name regi...</td>
-</tr>
-<tr>
-<th>9</th>
-<td>top_cast</td>
-<td>str</td>
-<td>Leading cast members.</td>
-<td>Credits dataset</td>
-<td>No transformation; retained from the original ...</td>
-<td>Some information about the cast is missing or ...</td>
-</tr>
-<tr>
-<th>10</th>
-<td>keywords_list</td>
-<td>str</td>
-<td>List of words that can be associated with a mo...</td>
-<td>Keywords dataset</td>
-<td>No transformation; retained from the original ...</td>
-<td>Some movies have keywords that are missing</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2fd89cff">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -12608,12 +9996,12 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cdd27d74">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cdd27d74">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [782]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"ABT dimensions:"</span><span class="p">,</span> <span class="n">movies_abt</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
@@ -12628,47 +10016,15 @@ Name: original_title, dtype: str</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>ABT dimensions: (9025, 11)
-Unique movie IDs: 9025
-Duplicate movie IDs: 0
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>movieId                 0
-user_rating_mean        0
-user_rating_count       0
-popularity              0
-budget               4409
-revenue              4288
-tmdbId                  0
-original_title          0
-director               24
-top_cast               90
-keywords_list         755
-dtype: int64</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1c60feda">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=1c60feda">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [783]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">abt_validation</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">movies_abt_validation</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span>
     <span class="s2">"movie_rows_before_merges"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">movies</span><span class="p">),</span>
     <span class="s2">"abt_rows_after_merges"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">movies_abt</span><span class="p">),</span>
     <span class="s2">"duplicate_movie_ids"</span><span class="p">:</span> <span class="n">movies_abt</span><span class="p">[</span><span class="s2">"movieId"</span><span class="p">]</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
@@ -12676,26 +10032,8 @@ dtype: int64</pre>
     <span class="s2">"movies_with_rating_summary"</span><span class="p">:</span> <span class="n">movies_abt</span><span class="p">[</span><span class="s2">"user_rating_count"</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
     <span class="s2">"movies_eligible_for_rating_target"</span><span class="p">:</span> <span class="n">movies_abt</span><span class="p">[</span><span class="s2">"user_rating_mean"</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
 <span class="p">})</span>
-<span class="n">display</span><span class="p">(</span><span class="n">abt_validation</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">movies_abt_validation</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>movie_rows_before_merges             9082
-abt_rows_after_merges                9025
-duplicate_movie_ids                     0
-duplicate_tmdb_ids                      0
-movies_with_rating_summary           9025
-movies_eligible_for_rating_target    9025
-dtype: int64</pre>
 </div>
 </div>
 </div>
@@ -12711,12 +10049,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bee2c858">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=bee2c858">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [784]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">checks</span> <span class="o">=</span> <span class="p">{</span>
@@ -12727,20 +10065,6 @@ dtype: int64</pre>
 
 <span class="n">checks</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[784]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>{'negative_budget': np.int64(0),
- 'zero_or_negative_user_rating_mean': np.int64(0),
- 'negative_revenue': np.int64(0)}</pre>
 </div>
 </div>
 </div>
@@ -12785,18 +10109,18 @@ dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Target-outcome-and-prediction-timing.">Target outcome and prediction timing.<a class="anchor-link" href="#Target-outcome-and-prediction-timing.">¶</a></h3><p>Predicting a movie's average user rating using movie characteristics available before or after release.</p>
+<h3 id="Target-outcome-and-prediction-timing.">Target outcome and prediction timing.<a class="anchor-link" href="#Target-outcome-and-prediction-timing.">¶</a></h3><p>Predicting a movie's average user rating using movie characteristics available before release.</p>
 <p>Target variable: <code>user_rating_mean</code></p>
-<p>The prediction occur before movie release. The predictor variables for my regression model will be <code>budget</code>, <code>top_cast</code>, and <code>director</code>.</p>
+<p>The predictiors are variables that are availabe before a movie is released. The predictor variables for my regression model will be <code>budget</code>, <code>top_cast</code>, and <code>director</code>. User rating mean is calculated after movies are released, therefore this variable cannot serve as a predictor as that will cause data leakage.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=31df85d1">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=31df85d1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [785]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">target</span> <span class="o">=</span> <span class="s1">'user_rating_mean'</span>
@@ -12815,206 +10139,6 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[785]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>count</th>
-<th>unique</th>
-<th>top</th>
-<th>freq</th>
-<th>mean</th>
-<th>std</th>
-<th>min</th>
-<th>25%</th>
-<th>50%</th>
-<th>75%</th>
-<th>max</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>movieId</th>
-<td>9025.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>30639.609751</td>
-<td>40335.546172</td>
-<td>1.0</td>
-<td>2820.0</td>
-<td>6233.0</td>
-<td>55652.0</td>
-<td>163949.0</td>
-</tr>
-<tr>
-<th>user_rating_mean</th>
-<td>9025.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>3.290203</td>
-<td>0.881612</td>
-<td>0.5</td>
-<td>2.833333</td>
-<td>3.5</td>
-<td>3.961538</td>
-<td>5.0</td>
-</tr>
-<tr>
-<th>user_rating_count</th>
-<td>9025.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>11.05928</td>
-<td>24.095433</td>
-<td>1.0</td>
-<td>1.0</td>
-<td>3.0</td>
-<td>9.0</td>
-<td>341.0</td>
-</tr>
-<tr>
-<th>popularity</th>
-<td>9025.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>7.282363</td>
-<td>9.394718</td>
-<td>0.000004</td>
-<td>2.957731</td>
-<td>6.435926</td>
-<td>9.874043</td>
-<td>547.488298</td>
-</tr>
-<tr>
-<th>budget</th>
-<td>4616.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>32708816.366551</td>
-<td>40944892.128747</td>
-<td>1.0</td>
-<td>5790000.0</td>
-<td>19000000.0</td>
-<td>42000000.0</td>
-<td>380000000.0</td>
-</tr>
-<tr>
-<th>revenue</th>
-<td>4737.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>94191868.605024</td>
-<td>168088767.167338</td>
-<td>1.0</td>
-<td>8946237.0</td>
-<td>33616692.0</td>
-<td>104384188.0</td>
-<td>2787965087.0</td>
-</tr>
-<tr>
-<th>tmdbId</th>
-<td>9025.0</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>38089.665928</td>
-<td>60965.477997</td>
-<td>2.0</td>
-<td>9437.0</td>
-<td>15658.0</td>
-<td>38802.0</td>
-<td>416437.0</td>
-</tr>
-<tr>
-<th>original_title</th>
-<td>9025</td>
-<td>8786</td>
-<td>Hamlet</td>
-<td>5</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-</tr>
-<tr>
-<th>director</th>
-<td>9001</td>
-<td>3576</td>
-<td>Woody Allen</td>
-<td>42</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-</tr>
-<tr>
-<th>top_cast</th>
-<td>8935</td>
-<td>8780</td>
-<td>Daniel Radcliffe|Rupert Grint|Emma Watson</td>
-<td>7</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-</tr>
-<tr>
-<th>keywords_list</th>
-<td>8270</td>
-<td>7902</td>
-<td>independent film</td>
-<td>92</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-<td>NaN</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=043a31b5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -13026,135 +10150,18 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=afd64256">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=afd64256">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [786]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">model_df</span> <span class="o">=</span> <span class="n">movies_abt</span><span class="p">[[</span><span class="n">target</span><span class="p">]</span> <span class="o">+</span> <span class="n">features</span><span class="p">]</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
 
 <span class="n">model_df</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[786]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>user_rating_mean</th>
-<th>budget</th>
-<th>top_cast</th>
-<th>director</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>3.702381</td>
-<td>812000.0</td>
-<td>Sterling Holloway|Herman Bing|John McLeish</td>
-<td>Samuel Armstrong</td>
-</tr>
-<tr>
-<th>1</th>
-<td>3.312500</td>
-<td>6000000.0</td>
-<td>Kurt Russell|Lee Van Cleef|Ernest Borgnine</td>
-<td>John Carpenter</td>
-</tr>
-<tr>
-<th>3</th>
-<td>3.891304</td>
-<td>15000000.0</td>
-<td>Charlton Heston|Jack Hawkins|Haya Harareet</td>
-<td>William Wyler</td>
-</tr>
-<tr>
-<th>4</th>
-<td>3.298077</td>
-<td>40000000.0</td>
-<td>Gary Oldman|Winona Ryder|Anthony Hopkins</td>
-<td>Francis Ford Coppola</td>
-</tr>
-<tr>
-<th>5</th>
-<td>4.021739</td>
-<td>1800000.0</td>
-<td>Gene Hackman|Fernando Rey|Roy Scheider</td>
-<td>William Friedkin</td>
-</tr>
-<tr>
-<th>...</th>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-<td>...</td>
-</tr>
-<tr>
-<th>9018</th>
-<td>3.500000</td>
-<td>37000000.0</td>
-<td>Bradley Cooper|Emma Stone|Rachel McAdams</td>
-<td>Cameron Crowe</td>
-</tr>
-<tr>
-<th>9019</th>
-<td>3.000000</td>
-<td>14800000.0</td>
-<td>Channing Tatum|Matt Bomer|Joe Manganiello</td>
-<td>Gregory Jacobs</td>
-</tr>
-<tr>
-<th>9021</th>
-<td>3.000000</td>
-<td>8000000.0</td>
-<td>Milo Ventimiglia|Alyssa Milano|Michael Weston</td>
-<td>Marc Schölermann</td>
-</tr>
-<tr>
-<th>9022</th>
-<td>3.500000</td>
-<td>30000000.0</td>
-<td>Cameron Diaz|James Marsden|Frank Langella</td>
-<td>Richard Kelly</td>
-</tr>
-<tr>
-<th>9024</th>
-<td>1.000000</td>
-<td>34000000.0</td>
-<td>Freddie Prinze Jr.|Jessica Biel|Fred Ward</td>
-<td>Mike Tollin</td>
-</tr>
-</tbody>
-</table>
-<p>4608 rows × 4 columns</p>
-</div>
 </div>
 </div>
 </div>
@@ -13171,32 +10178,16 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d65e7ce8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=d65e7ce8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [787]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">model_df</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[787]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>user_rating_mean    0
-budget              0
-top_cast            0
-director            0
-dtype: int64</pre>
 </div>
 </div>
 </div>
@@ -13208,10 +10199,9 @@ dtype: int64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Selecting-features-available-before-release-date.">Selecting features available before release date.<a class="anchor-link" href="#Selecting-features-available-before-release-date.">¶</a></h3><p>movieId: movieId is a unique identifier, not a meaningful movie characteristic. A larger ID doesn't imply a higher rating or better movie.</p>
-<p>budget: Budget is generally established before a movie's release. Higher budgets sometimes allow studios to invest more in visual effects, production design, and other aspects of filmmaking. Those investments could influence audience satisfaction and ratings.</p>
-<p>top_cast: A movie’s cast is generally announced before a movie's release. An actor's experience, reputation or popularity could be associated with audience expectations and ratings.</p>
-<p>director: A movie’s director is generally announced before a movie's release. A director's experience, reputation or popularity could be associated with audience expectations and ratings.</p>
+<h3 id="Selecting-features-available-before-release-date.">Selecting features available before release date.<a class="anchor-link" href="#Selecting-features-available-before-release-date.">¶</a></h3><p><code>budget</code>: Budget is generally established before a movie's release. Higher budgets sometimes allow studios to invest more in visual effects, production design, and other aspects of filmmaking. Those investments could influence audience satisfaction and ratings.</p>
+<p><code>top_cast</code>: A movie’s cast is generally announced before a movie's release. An actor's experience, reputation or popularity could be associated with audience expectations and ratings.</p>
+<p><code>director</code>: A movie’s director is generally announced before a movie's release. A director's experience, reputation or popularity could be associated with audience expectations and ratings.</p>
 </div>
 </div>
 </div>
@@ -13226,12 +10216,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=163f4944">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=163f4944">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [788]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">hist</span> <span class="o">=</span> <span class="n">model_df</span><span class="p">[</span><span class="s1">'user_rating_mean'</span><span class="p">]</span><span class="o">.</span><span class="n">hist</span><span class="p">()</span>
@@ -13239,24 +10229,6 @@ dtype: int64</pre>
 <span class="n">hist</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Number of Movies"</span><span class="p">)</span>
 <span class="n">hist</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"user_rating_mean"</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[788]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>Text(0.5, 1.0, 'user_rating_mean')</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
-<img alt="No description has been provided for this image" class="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAHHCAYAAABeLEexAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjksIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvJkbTWQAAAAlwSFlzAAAPYQAAD2EBqD+naQAAP4tJREFUeJzt3Xt8z/X///H7e7OjbZjDZplZyFkOixZFGUsS8qnUqjnEJ205VQ6fT86VQ0Ikyq9MfUgqJNVYyEqOcwhJlFMxK8Mc32bv1++Pvt6X3g3tzfswXrfr5bILr+fr+Xq9Hq/X8+K9u9fpbTEMwxAAAICJ+Xi7AAAAAG8jEAEAANMjEAEAANMjEAEAANMjEAEAANMjEAEAANMjEAEAANMjEAEAANMjEAEAANMjEAEwjX379slisSgtLc3bpQAoZghEAG44c+fO1eTJk71dBoDriIXvMgNwo7n//vu1fft27du3z6HdMAxZrVb5+fnJ19fXO8UBKJY4QwTA7Ww2m86dO3fVy585c8YldVgsFgUGBhKGABRCIAJucF27dlWVKlUKtY8YMUIWi8U+nZGRoebNm6t06dIKCQlRjRo19J///MdhGavVquHDh6tatWoKCAhQdHS0Bg4cKKvV6tDPYrEoNTVVc+bMUZ06dRQQEKD09PQi1duyZUvVrVtXWVlZuuuuuxQcHGyv49NPP1W7du0UFRWlgIAAVa1aVaNHj1ZBQYHD8p9//rn2798vi8Uii8Vi3/9L3UPUtWtXhYSE6LffflPHjh0VEhKi8uXL6/nnn3dYryQdPXpUTzzxhMLCwlS6dGklJydr69atTt+X9PXXX8tisWj+/PkaOXKkbrrpJoWGhupf//qXTpw4IavVqn79+qlChQoKCQlRt27dCh1jSfrf//6nxo0bKygoSOHh4erSpYsOHjzo0Oebb77RQw89pMqVK9vHrH///jp79qxDP2eOA3AjKuHtAgB4344dO3T//ferfv36GjVqlAICArRnzx6tXr3a3sdms+mBBx7Qt99+q169eqlWrVratm2bJk2apJ9++kmLFi1yWOeKFSs0f/58paamqly5cpcMZZdz9OhRtW3bVl26dNHjjz+uiIgISVJaWppCQkI0YMAAhYSEaMWKFRo2bJjy8vL06quvSpL++9//6sSJE/r11181adIkSVJISMgVt1dQUKDExEQ1bdpUEyZM0FdffaXXXntNVatWVe/eve373759e61fv169e/dWzZo19emnnyo5ObnI+/V3Y8aMUVBQkAYPHqw9e/Zo6tSp8vPzk4+Pj44dO6YRI0Zo7dq1SktLU2xsrIYNG2Zf9uWXX9bQoUP18MMP66mnntLvv/+uqVOn6q677tLmzZtVunRpSdJHH32kM2fOqHfv3ipbtqzWr1+vqVOn6tdff9VHH33k9HEAblgGgBtacnKyERMTU6h9+PDhxsWPgEmTJhmSjN9///2y63n//fcNHx8f45tvvnFonzFjhiHJWL16tb1NkuHj42Ps2LHD6XpbtGhhSDJmzJhRaN6ZM2cKtf373/82goODjXPnztnb2rVrd8l93rt3ryHJmDVrlr0tOTnZkGSMGjXKoW/Dhg2Nxo0b26c/+eQTQ5IxefJke1tBQYFxzz33FFrnP1m5cqUhyahbt65x/vx5e/ujjz5qWCwWo23btg794+PjHfZn3759hq+vr/Hyyy879Nu2bZtRokQJh/ZLHbMxY8YYFovF2L9/v72tqMcBuFFxyQyA/WzCp59+KpvNdsk+H330kWrVqqWaNWvqjz/+sP/cc889kqSVK1c69G/RooVq1659VfUEBASoW7duhdqDgoLsfz958qT++OMP3XnnnTpz5ox+/PHHq9rWRU8//bTD9J133qlffvnFPp2eni4/Pz/17NnT3ubj46OUlJSr3uaTTz4pPz8/+3TTpk1lGIa6d+/u0K9p06Y6ePCgLly4IElasGCBbDabHn74YYexiIyMVPXq1R3G4q/H7PTp0/rjjz90xx13yDAMbd68uVBN/3QcgBsVl8wA6JFHHtH/+3//T0899ZQGDx6sVq1a6cEHH9S//vUv+fj8+f+m3bt3a+fOnSpfvvwl15GTk+MwHRsbe9X13HTTTfL39y/UvmPHDr344otasWKF8vLyHOadOHHiqrcXGBhYaL/KlCmjY8eO2af379+vihUrKjg42KFftWrVrnq7lStXdpguVaqUJCk6OrpQu81m04kTJ1S2bFnt3r1bhmGoevXql1zvX0PWgQMHNGzYMC1evNhhf6TCx6woxwG4URGIgBvcX2+c/qu/3igbFBSkzMxMrVy5Up9//rnS09P14Ycf6p577tGyZcvk6+srm82mevXqaeLEiZdc399/if/1zISzLrXs8ePH1aJFC4WFhWnUqFGqWrWqAgMDtWnTJg0aNOiyZ7aKwltPnV1uu5drN/7vLSk2m00Wi0VffvnlJftevGeqoKBArVu3Vm5urgYNGqSaNWuqZMmS+u2339S1a9dCx4yn72BmBCLgBlemTBkdP368UPv+/fsdpn18fNSqVSu1atVKEydO1CuvvKL//ve/WrlypRISElS1alVt3bpVrVq1umzIcqevv/5aR48e1YIFC3TXXXfZ2/fu3Vuorzvqi4mJ0cqVK3XmzBmHs0R79uxx+bb+SdWqVWUYhmJjY3XLLbdctt+2bdv0008/afbs2XryySft7RkZGZ4oE7iucA8RcIOrWrWqTpw4oe+//97edvjwYS1cuNA+nZubW2i5Bg0aSJL9ce+HH35Yv/32m2bOnFmo79mzZ3X69GkXV+7o4tkL4y/vkj1//rzefPPNQn1Llix5TZfQLiUxMVH5+fkO+2+z2TRt2jSXbqcoHnzwQfn6+mrkyJEOx0P68/gcPXpU0qWPmWEYev311z1XLHCd4AwRcIPr0qWLBg0apE6dOqlPnz46c+aMpk+frltuuUWbNm2SJI0aNUqZmZlq166dYmJilJOTozfffFOVKlVS8+bNJUlPPPGE5s+fr6efflorV65Us2bNVFBQoB9//FHz58/X0qVLFRcX57b9uOOOO1SmTBklJyerT58+slgsev/99wsFAklq3LixPvzwQw0YMEC33XabQkJC1L59+2vafseOHdWkSRM999xz2rNnj2rWrKnFixfbw6Qnz5pVrVpVL730koYMGaJ9+/apY8eOCg0N1d69e7Vw4UL16tVLzz//vGrWrKmqVavq+eef12+//aawsDB98skn3BMEXAKBCLjBlS1bVgsXLtSAAQM0cOBAxcbGasyYMdq9e7c9ED3wwAPat2+f3n33Xf3xxx8qV66cWrRooZEjR9pv9PXx8dGiRYs0adIkvffee1q4cKGCg4N18803q2/fvle8dOOq/ViyZImee+45vfjiiypTpowef/xxtWrVSomJiQ59n3nmGW3ZskWzZs3SpEmTFBMTc82ByNfXV59//rn69u2r2bNny8fHR506ddLw4cPVrFkzBQYGXtP6nTV48GDdcsstmjRpkkaOHCnpz/u42rRpowceeEDSnzdXf/bZZ+rTp4/GjBmjwMBAderUSampqbr11ls9Wi9Q3PFdZgBwDRYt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yhT7/FKlSmnZsmVKSUlR48aNVa5cOQ0bNoxH7gEAgJ1XA1HLli1lGJd/5NFisWjUqFEaNWrUZfuEh4dr7ty5V9xO/fr19c0331x1nQAA4MZWbO8hAgAA8BQCEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAMD0CEQAAML0S3i4AALytyuDP3br+AF9D45tIdUcslbXA4tZtAbg6nCECAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmRyACAACmV6wDUUFBgYYOHarY2FgFBQWpatWqGj16tAzDsPcxDEPDhg1TxYoVFRQUpISEBO3evdthPbm5uUpKSlJYWJhKly6tHj166NSpU57eHQAAUEwV60A0btw4TZ8+XW+88YZ27typcePGafz48Zo6daq9z/jx4zVlyhTNmDFD69atU8mSJZWYmKhz587Z+yQlJWnHjh3KyMjQkiVLlJmZqV69enljlwAAQDFUwtsFXMl3332nDh06qF27dpKkKlWq6IMPPtD69esl/Xl2aPLkyXrxxRfVoUMHSdJ7772niIgILVq0SF26dNHOnTuVnp6uDRs2KC4uTpI0depU3XfffZowYYKioqK8s3MAAKDYKNaB6I477tDbb7+tn376Sbfccou2bt2qb7/9VhMnTpQk7d27V9nZ2UpISLAvU6pUKTVt2lRr1qxRly5dtGbNGpUuXdoehiQpISFBPj4+WrdunTp16lRou1arVVar1T6dl5cnScrPz1d+fr67dve6dvG4cHyKB8bDOQG+xj93upb1+xgOf8L7nBkT/h25n7s+s5xZn9OB6ODBg7JYLKpUqZIkaf369Zo7d65q167t8stQgwcPVl5enmrWrClfX18VFBTo5ZdfVlJSkiQpOztbkhQREeGwXEREhH1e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AACYHoEIAACYHoEI1yQzM1Pt27dXVFSULBaLFi1a5O2STG3MmDG67bbbFBoaqgoVKqhjx47atWuXt8syrenTp6t+/fr2l83Fx8fryy+/9HZZ+D9jx46VxWJRv379vF2KaY0YMUIWi8Xhp2bNml6phUCEa3L69GndeuutmjZtmrdLgaRVq1YpJSVFa9euVUZGhvLz89WmTRudPn39f4Hw9ahSpUoaO3assrKytHHjRt1zzz3q0KGDduzY4e3STG/Dhg166623VL9+fW+XYnp16tTR4cOH7T/ffvutV+ow1XuI4Hpt27ZV27ZtvV0G/k96errDdFpamipUqKCsrCzdddddXqrKvNq3b+8w/fLLL2v69Olau3at6tSp46WqcOrUKSUlJWnmzJl66aWXvF2O6ZUoUeKS3yvqaZwhAm5gJ06ckCSFh4d7uRIUFBRo3rx5On36tOLj471djqmlpKSoXbt2SkhI8HYpkLR7925FRUXp5ptvVlJSkg4cOOCVOjhDBNygbDab+vXrp2bNmqlu3breLse0tm3bpvj4eJ07d04hISFauHChateu7e2yTGvevHnatGmTNmzY4O1SIKlp06ZKS0tTjRo1dPjwYY0cOVJ33nmntm/frtDQUI/WQiACblApKSnavn27167H4081atTQli1bdOLECX388cdKTk7WqlWrCEVecPDgQfXt21cZGRkKDAz0djmQHG65qF+/vpo2baqYmBjNnz9fPXr08GgtBCLgBpSamqolS5YoMzNTlSpV8nY5pubv769q1apJkho3bqwNGzbo9ddf11tvveXlyswnKytLOTk5atSokb2toKBAmZmZeuONN2S1WuXr6+vFClG6dGndcsst2rNnj8e3TSACbiCGYejZZ5/VwoUL9fXXXys2NtbbJeFvbDabrFart8swpVatWmnbtm0Obd26dVPNmjU1aNAgwlAxcOrUKf3888964oknPL5tAhGuyalTpxyS/N69e7VlyxaFh4ercuXKXqzMnFJSUjR37lx9+umnCg0NVXZ2tiSpVKlSCgoK8nJ15jNkyBC1bdtWlStX1smTJzV37lx9/fXXWrp0qbdLM6XQ0NBC99OVLFlSZcuW5T47L3n++efVvn17xcTE6NChQxo+fLh8fX316KOPerwWAhGuycaNG3X33XfbpwcMGCBJSk5OVlpampeqMq/p06dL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"/>
 </div>
 </div>
 </div>
@@ -13311,7 +10283,7 @@ dtype: int64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [789]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
@@ -13322,12 +10294,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a40d3608">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=a40d3608">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [790]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">movies_abt</span> <span class="o">=</span> <span class="n">movies_abt</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"movieId"</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -13346,24 +10318,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[790]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>(4608, 4)</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6a5a6be9">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=6a5a6be9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [791]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 75% training, 25% test (random_state makes the split reproducible)</span>
@@ -13380,24 +10340,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[791]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>((3456, 3), (1152, 3))</pre>
-</div>
-</div>
-</div>
-</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=96645755">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [792]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">cast_counts</span> <span class="o">=</span> <span class="n">X_train</span><span class="p">[</span><span class="s1">'top_cast'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
@@ -13434,12 +10382,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2322afdc">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=2322afdc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [793]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">train_average</span> <span class="o">=</span> <span class="n">y_train</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
@@ -13453,26 +10401,12 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Training average user rating mean: 3.218
-Baseline MAE: 0.595
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b260ca63">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b260ca63">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [794]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">X_train_encoded</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">get_dummies</span><span class="p">(</span>
@@ -13500,18 +10434,6 @@ Baseline MAE: 0.595
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[794]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>((3456, 10), (1152, 10))</pre>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=20c6c497">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -13524,12 +10446,12 @@ Baseline MAE: 0.595
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=91345a75">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=91345a75">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [795]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">regression_metrics</span><span class="p">(</span><span class="n">model_name</span><span class="p">,</span> <span class="n">decision_time</span><span class="p">,</span> <span class="n">actual</span><span class="p">,</span> <span class="n">predicted</span><span class="p">):</span>
@@ -13562,62 +10484,6 @@ Baseline MAE: 0.595
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[795]:</div>
-<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
-<div>
-<style scoped="">
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-<thead>
-<tr style="text-align: right;">
-<th></th>
-<th>model</th>
-<th>decision_time</th>
-<th>MAE</th>
-<th>RMSE</th>
-<th>R_squared</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th>0</th>
-<td>Baseline</td>
-<td>Before release</td>
-<td>0.595</td>
-<td>0.764</td>
-<td>-0.000</td>
-</tr>
-<tr>
-<th>1</th>
-<td>Model A</td>
-<td>Before release</td>
-<td>0.588</td>
-<td>0.758</td>
-<td>0.014</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d748cf6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -13631,12 +10497,12 @@ Baseline MAE: 0.595
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6f031b44">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=6f031b44">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [796]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">metrics_path</span> <span class="o">=</span> <span class="n">output_dir</span> <span class="o">/</span> <span class="s2">"movies_model_metrics.csv"</span>
@@ -13651,20 +10517,6 @@ Baseline MAE: 0.595
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Saved:"</span><span class="p">,</span> <span class="n">metrics_path</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Shape:"</span><span class="p">,</span> <span class="n">metrics_df</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: /workspaces/banban6003-project-option-1-movies-rubenruiz/outputs/movies_model_metrics.csv
-Shape: (2, 4)
-</pre>
 </div>
 </div>
 </div>
@@ -13698,7 +10550,7 @@ Shape: (2, 4)
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Business-Interpretation">Business Interpretation<a class="anchor-link" href="#Business-Interpretation">¶</a></h3><p>Average user mean is a meaningful target because it lets movie companies and streaming services know how people are reacting to their products and it serves as a feedback to see what elements of a movie are useful or not useful for future productions. The model is better than a simple baseline, but they do not differ by a lot. The errors may be acceptable because the model might indicate that the average ratings may be consistent with other factors such as genre, audience or marketing. The predictors are available early enough, so the reported results from the might be consistent across movies.</p>
+<h3 id="Business-Interpretation">Business Interpretation<a class="anchor-link" href="#Business-Interpretation">¶</a></h3><p>Average user mean is a meaningful target because it lets movie companies and streaming services know how people are reacting to their products and it serves as a feedback to see what elements of a movie are useful or not useful for future productions. The model is better than a simple baseline, but they do not differ by a lot. The predictors are available ahead or release date, so the reported results are consistent across movies. The errors that the model makes are justifiable given the small amount of predictors. It would be interesting to see if the model would perform any differently if it included factors such as genre, audience or marketing.</p>
 </div>
 </div>
 </div>
@@ -13734,8 +10586,8 @@ Shape: (2, 4)
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="Ethics-and-Responsible-Use">Ethics and Responsible Use<a class="anchor-link" href="#Ethics-and-Responsible-Use">¶</a></h3><p>This model primarily affects and concerns movie companies and streaming services because it may help inform decisions about the planning and production process of future movies. If the model produces inaccurate results, this indicates that movie companies and streaming services need to further examine budget, top cast, and director before a movie's release.</p>
 <p>Humans should review the model's predictions because movie ratings are ultimately based on personal preferences. Therefore, the model's output may not accurately reflect a consistent relationship between the predictors and the response variable.</p>
-<p>The data that should not be used include production countries, production companies, and adult status, as these factors may restrict general audiences from rating a movie for reasons unrelated to the movie itself.</p>
-<p>Results should be monitored by examining the MAE and observing how it behaves as the model is evaluated against new additional movies with at least one review.</p>
+<p>The data that should not be used include production countries and adult status, as these factors may restrict general audiences from rating a movie for reasons unrelated to the movie itself. Production countries could introduce assumptions about the quality and audience reception of movies based on their country of origin. Adult status may receive different ratings that could lean toward high or low reviews. Neither variable is inadequate, but the model is strictly working with the three previously stated predictors.</p>
+<p>The reduction from 9,025 ABT rows to 4,608 modeling rows happened after removing rows with missing <code>user_rating_mean</code>, <code>budget</code>, <code>top_cast</code> and <code>director</code> in the train/test split. This resulted in working with approximately 51.1% of the original ABT. The threshold was movies with at least one review, so a limitation worth noting is that movies with only one recorded rating could still qualify for the modeling dataset if its budget, cast, and director were all available.</p>
 </div>
 </div>
 </div>
@@ -13797,12 +10649,12 @@ Shape: (2, 4)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f6268a38">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f6268a38">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [797]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">final_abt_path</span> <span class="o">=</span> <span class="n">output_dir</span> <span class="o">/</span> <span class="s2">"movies_final_abt.csv"</span>
@@ -13810,20 +10662,6 @@ Shape: (2, 4)
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Saved:"</span><span class="p">,</span> <span class="n">final_abt_path</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Shape:"</span><span class="p">,</span> <span class="n">movies_abt</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: /workspaces/banban6003-project-option-1-movies-rubenruiz/outputs/movies_final_abt.csv
-Shape: (9025, 11)
-</pre>
 </div>
 </div>
 </div>
@@ -13839,12 +10677,12 @@ Shape: (9025, 11)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1b8b8337">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=1b8b8337">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [798]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">dictionary_path</span> <span class="o">=</span> <span class="n">output_dir</span> <span class="o">/</span> <span class="s2">"movies_data_dictionary.csv"</span>
@@ -13852,20 +10690,6 @@ Shape: (9025, 11)
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Saved:"</span><span class="p">,</span> <span class="n">dictionary_path</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Shape:"</span><span class="p">,</span> <span class="n">data_dictionary</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: /workspaces/banban6003-project-option-1-movies-rubenruiz/outputs/movies_data_dictionary.csv
-Shape: (11, 6)
-</pre>
 </div>
 </div>
 </div>
@@ -13881,12 +10705,12 @@ Shape: (11, 6)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=35344ca3">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=35344ca3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [799]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">metrics_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
@@ -13905,20 +10729,6 @@ Shape: (11, 6)
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: /workspaces/banban6003-project-option-1-movies-rubenruiz/outputs/movies_model_metrics.csv
-Shape: (2, 5)
-</pre>
-</div>
-</div>
-</div>
-</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c2041988">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -13930,12 +10740,12 @@ Shape: (2, 5)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0a2ca02e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=0a2ca02e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [800]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">report_path</span> <span class="o">=</span> <span class="n">REPORTS_DIR</span> <span class="o">/</span> <span class="s2">"movies_final_report.html"</span>
@@ -13946,76 +10756,12 @@ Shape: (2, 5)
 </div>
 </div>
 </div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: /workspaces/banban6003-project-option-1-movies-rubenruiz/reports/movies_final_report.html
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=70b67ebc">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Saved-ABT-to-CSV">Saved ABT to CSV<a class="anchor-link" href="#Saved-ABT-to-CSV">¶</a></h3>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=31df560f">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [801]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">abt</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">output_dir</span> <span class="o">/</span> <span class="s2">"movies_final_abt.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e4bd44c6">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Saved-Data-Dictionary-to-CSV">Saved Data Dictionary to CSV<a class="anchor-link" href="#Saved-Data-Dictionary-to-CSV">¶</a></h3>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3a518cc3">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [802]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">data_dictionary</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">output_dir</span> <span class="o">/</span> <span class="s2">"movies_data_dictionary.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
- 
-</pre></div>
-</div>
-</div>
-</div>
-</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cbe1624d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [803]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Save final deliverables only after your ABT and documentation are complete.</span>
