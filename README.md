@@ -1,9 +1,9 @@
-#Understanding Movie Ratings From Pre-Release Factors
+# Understanding Movie Ratings From Pre-Release Factors
 
 Ruben Ruiz-Barriga
 ***Course: BAN 6003 (Data Management and Analytics Integration)***
 
-This repository contains the project  notebook, curated data files, environment files, and output folders for the final project .
+This repository contains the project notebook, curated data files, environment files, and output folders for the final project.
 
 ## Start Here
 
@@ -33,12 +33,12 @@ The original CSV datasets used in this project are stored in the `data/` directo
 
 The project uses the following datasets:
 
-- `movies.csv`
-- `ratings.csv`
-- `credits.csv`
-- `keywords.csv`
+- movies_metadata.csv
+- ratings.csv
+- credits_curated.csv
+- keywords_curated.csv
 
-This option uses movie metadata, user ratings, links, credits, and keywords. A common final ABT is one row per movie.
+This project uses movie metadata, user ratings, credits, and keywords. The final ABT contains one row per movie.
 
 Important: `ratings.csv` is rating-event-level, not movie-level. Aggregate ratings by `movieId` before merging ratings into a movie-level ABT.
 
@@ -48,7 +48,7 @@ See `data/README.md` for row meaning, expected keys, and join guidance for each 
 
 Recommended path:
 
-1. Clone or download the GitHub repository from this template.
+1. Clone or download the project repository from this template.
 2. You can work in GitHub Codespaces or in local VS Code.
 3. Install dependencies with python -m pip install -r requirements.txt if working locally.
 4. Open notebooks/movie_final_project.ipynb.
