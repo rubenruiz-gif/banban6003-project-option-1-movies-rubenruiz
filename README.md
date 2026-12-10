@@ -82,3 +82,10 @@ project/
 │
 ├── README.md
 └── requirements.txt
+
+## AI Use Disclosure
+ChatGPT was used as an AI assistance tool throughout this project to explain and provide Python and SQL syntax support, clarify modeling concepts, and assist with understanding model evaluation metrics.
+
+ChatGPT also assisted with troubleshooting model reproducibility issues related to data ordering and train/test splitting. Additionally, it was used to review and revise selected written explanations, provide feedback on grammar, sentence structure, and clarity, clarify technical concepts, and provide a template for organizing the project's README file.
+
+The code, data preparation, model development, results, analysis, interpretations, and conclusions submitted in this project are my own.
